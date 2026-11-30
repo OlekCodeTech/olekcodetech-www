@@ -6,6 +6,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
 import JsonLd from "@/components/JsonLd";
+import IntroOverlay from "@/components/IntroOverlay";
+import PageTransition from "@/components/PageTransition";
 import { site } from "@/data/site";
 import { siteUrl } from "@/lib/utils";
 
@@ -76,6 +78,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="pl" className={`${manrope.variable} ${dmSans.variable}`} suppressHydrationWarning>
       <body className="min-h-screen bg-ink text-body">
         <Script id="js-class" strategy="beforeInteractive">{`document.documentElement.classList.add('js')`}</Script>
+        <IntroOverlay />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-pill focus:bg-cyan focus:px-4 focus:py-2 focus:text-ink"
@@ -84,7 +87,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </a>
         <Header />
         <main id="main" className="pt-[76px]">
-          {children}
+          <PageTransition>{children}</PageTransition>
         </main>
         <Footer />
         <CookieBanner />
