@@ -22,11 +22,11 @@ export const metadata: Metadata = pageMeta({
 });
 
 const featuredTitles = [
+  "System TMS – OlekCodeTech × KOVERN",
   "IJK Transport – Krzysztof Maślanka",
   "DS Paliwa",
   "SZYJA Hair Academy",
   "RAV - Sklep elektryczny",
-  "Marsol Developer",
   "CRM E-Numerika Biuro Księgowe",
 ];
 

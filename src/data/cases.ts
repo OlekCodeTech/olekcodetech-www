@@ -7,6 +7,41 @@ import type { CaseStudy } from "./types";
  */
 export const cases: CaseStudy[] = [
   {
+    slug: "system-tms-dla-firmy-transportowej",
+    client: "Firma transportowa (OlekCodeTech × KOVERN)",
+    title: "System TMS dla firmy transportowej – zlecenia, trasy, flota i aplikacja kierowcy",
+    metaTitle: "System TMS na zamówienie | Case study OlekCodeTech × KOVERN",
+    metaDescription:
+      "System TMS zbudowany od zera dla firmy transportowej: panel dyspozytora, trasy, flota, plan załadunku, kalendarz dostępności aut i aplikacja dla kierowców.",
+    portfolioTitle: "System TMS – OlekCodeTech × KOVERN",
+    type: "system",
+    industry: "Transport i logistyka",
+    year: "2026",
+    summary:
+      "Dla firmy transportowej budujemy od zera system TMS, w którym dyspozytor prowadzi zlecenia, układa trasy i przydziela pojazdy, a kierowca dostaje trasę w aplikacji na telefonie. Projekt realizujemy wspólnie z agencją KOVERN: OlekCodeTech odpowiada za oprogramowanie, od bazy danych po aplikację mobilną. System pracuje na produkcji i jest rozwijany etapami, razem z zespołem klienta.",
+    challenge: [
+      "Firma planowała przewozy w arkuszach i na podstawie dokumentów zleceń przesyłanych w PDF. Dane o ładunku, adresach i terminach były przepisywane ręcznie, a o tym, czy towar zmieści się na konkretnym aucie i czy pojazd jest w danym dniu wolny, dyspozytor musiał pamiętać sam.",
+      "Gotowe programy TMS nie pasowały do sposobu pracy firmy: nietypowe zestawy pojazdów, własne zasady załadunku i numeracji zleceń, potrzeba pełnej historii zmian. Potrzebny był system zbudowany wokół tych zasad, a nie odwrotnie.",
+    ],
+    scope: [
+      "Panel dyspozytora: karta zlecenia z adresami, terminami, wymiarami i wagą ładunku, statusy od przyjęcia do zakończenia, filtry i wyszukiwarka.",
+      "Trasy: grupowanie zleceń, kolejność punktów, przydział pojazdu i kierowcy oraz wskaźnik wykorzystania wagi i przestrzeni ładunkowej.",
+      "Kartoteka floty: pojazdy, przyczepy i zestawy z wymiarami oraz ładownością, a także widok wykorzystania floty w wybranym okresie.",
+      "Plan załadunku: rozmieszczenie ładunku na pojeździe w widoku 2D i ostrzeżenia, gdy towar nie mieści się wymiarami lub wagą.",
+      "Kalendarz dostępności aut, który pokazuje, kiedy pojazd wyjeżdża i wraca, i ostrzega przed zaplanowaniem zajętego auta.",
+      "Zlecenia z dokumentów PDF: dokument jest dołączany do zlecenia, a dane ładunku trafiają do karty bez ręcznego przepisywania.",
+      "Aplikacja mobilna dla kierowców: trasa punkt po punkcie, informacje o ładunku i zmiana statusów w terenie.",
+      "Role użytkowników (administrator, dyspozytor, kierowca), archiwum zleceń z dokumentami i eksportem oraz pełna historia zdarzeń: kto, co i kiedy zmienił.",
+    ],
+    stack: ["Next.js", "TypeScript", "tRPC", "Prisma", "PostgreSQL", "Tailwind CSS", "Expo (React Native)"],
+    results: [
+      "Zlecenia, trasy, flota i dokumenty są w jednym systemie zamiast w arkuszach i skrzynce pocztowej. Dyspozytor przed zaplanowaniem trasy widzi, czy ładunek zmieści się na aucie i czy pojazd jest wolny.",
+      "System jest rozwijany etapami: nowe funkcje trafiają najpierw do wersji testowej, a po akceptacji klienta na produkcję. Dzięki temu firma korzysta z gotowych modułów, zanim powstaną kolejne.",
+    ],
+    services: ["aplikacje-dedykowane", "integracje-systemow-it"],
+    landings: ["systemy-dla-firm-transportowych", "aplikacje-webowe-react-nextjs", "aplikacje-mobilne-dla-firm", "oprogramowanie-na-zamowienie"],
+  },
+  {
     slug: "drobud-strona-nextjs-i-wizytowka-google-firmy-wykonczeniowej",
     client: "DroBud",
     title: "Strona w Next.js, SEO lokalne i wizytówka Google dla firmy wykończeniowej DroBud",

@@ -641,7 +641,7 @@ export const appLandings: LandingPage[] = [
       "program do zarządzania transportem",
       "oprogramowanie dla logistyki",
     ],
-    portfolio: ["CRM E-Numerika Biuro Księgowe", "Plonio.pl", "Komunalne Wieluń"],
+    portfolio: ["System TMS – OlekCodeTech × KOVERN", "CRM E-Numerika Biuro Księgowe", "Plonio.pl"],
   },
 ];
 
