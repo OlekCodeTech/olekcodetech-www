@@ -30,7 +30,7 @@ const pillars = [
 const aboutStats = [
   { value: 50, suffix: "+", label: "Zrealizowanych projektów IT", sub: "strony WWW, sklepy, systemy, automatyzacje" },
   { value: 5, suffix: ",0", label: "Średnia ocen w Google", sub: "na podstawie opinii klientów" },
-  { value: 10, suffix: "", label: "Stałych klientów", sub: "opieka IT i rozwój systemów" },
+  { value: 10, suffix: "+", label: "Stałych klientów", sub: "opieka IT i rozwój systemów" },
   { value: 24, suffix: "h", label: "Czas reakcji na zgłoszenie", sub: "w dni robocze, dla firm objętych stałą obsługą" },
 ];
 
