@@ -1,3 +1,4 @@
+import Reviews from "@/components/Reviews";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
@@ -28,9 +29,9 @@ const pillars = [
 
 const aboutStats = [
   { value: 50, suffix: "+", label: "Zrealizowanych projektów IT", sub: "strony WWW, sklepy, systemy, automatyzacje" },
-  { value: 98, suffix: "%", label: "Zadowolonych klientów", sub: "długofalowa współpraca i rekomendacje" },
+  { value: 19, suffix: "", label: "Opinii w Google", sub: "średnia ocen 5,0 na 5" },
   { value: 7, suffix: "+", label: "Klientów długoterminowych", sub: "opieka IT i rozwój systemów" },
-  { value: 24, suffix: "h", label: "Wsparcie techniczne i opieka IT", sub: "dla firm objętych stałą obsługą" },
+  { value: 24, suffix: "h", label: "Czas reakcji na zgłoszenie", sub: "w dni robocze, dla firm objętych stałą obsługą" },
 ];
 
 export default function AboutPage() {
@@ -97,6 +98,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <Reviews limit={3} />
       <StatsBand items={aboutStats} title="Nasz wpływ w liczbach" lead="Zobacz, jak rozwiązania OlekCodeTech realnie wspierają rozwój firm." />
 
       <section className="py-16 lg:py-24">

@@ -57,6 +57,7 @@ const orgJsonLd = {
   sameAs: [site.social.facebook, site.social.instagram],
   contactPoint: { "@type": "ContactPoint", telephone: site.phone, email: site.email, contactType: "customer service", areaServed: "PL", availableLanguage: ["pl"] },
   priceRange: "$$",
+  openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "20:00" }],
   founder: { "@type": "Person", "@id": `${siteUrl}/o-nas/#piotr-olek`, name: "Piotr Olek", sameAs: ["https://www.linkedin.com/in/piotrolek/"] },
   foundingDate: site.founded,
   areaServed: [

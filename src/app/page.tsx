@@ -7,6 +7,7 @@ import { cases } from "@/data/cases";
 import PortfolioGrid from "@/components/PortfolioGrid";
 import { AboutTeaser, BlogTeaser, CtaBand, ServicesGrid, StatsBand } from "@/components/sections";
 import Faq from "@/components/Faq";
+import Reviews from "@/components/Reviews";
 import { homeFaq } from "@/data/home-faq";
 import { Statement } from "@/components/home";
 import { Button, Container, SectionHeading } from "@/components/ui";
@@ -70,7 +71,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-
+      <Reviews />
       <AboutTeaser />
       <BlogTeaser posts={posts} />
       <Faq items={homeFaq} title="OlekCodeTech w pigułce" eyebrow="Najczęstsze pytania" lead="Krótkie odpowiedzi dla osób, które trafiają do nas pierwszy raz." />

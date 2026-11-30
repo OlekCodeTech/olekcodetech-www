@@ -10,6 +10,7 @@ import { site } from "@/data/site";
 import PageHero from "./PageHero";
 import PortfolioGrid from "./PortfolioGrid";
 import Faq from "./Faq";
+import Reviews from "./Reviews";
 import Reveal from "./Reveal";
 import JsonLd from "./JsonLd";
 import { Button, Card, CheckList, Container, SectionHeading } from "./ui";
@@ -244,6 +245,7 @@ export default function LandingView({ page }: { page: LandingPage }) {
       <Faq items={page.faq} lead={page.faqLead ?? faqLead} title={product ? `${product.name} – najczęstsze pytania` : undefined} />
 
       {/* Poradniki z bloga – nie na podstronach produktów InsERT (tam każdy h2 musi zawierać nazwę produktu). */}
+      {!product && <Reviews limit={3} />}
       {!product && <BlogTeaser posts={guides} eyebrow="Z bloga" title="Poradniki w tym temacie" />}
 
       {(seeAlso.length > 0) && (

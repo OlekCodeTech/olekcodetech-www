@@ -6,7 +6,7 @@ import VideoPlayer from "./VideoPlayer";
 const proof = [
   { value: "50+", label: "zrealizowanych projektów" },
   { value: "7+", label: "lat doświadczenia" },
-  { value: "98%", label: "zadowolonych klientów" },
+  { value: "5,0", label: "średnia z 19 opinii w Google" },
 ];
 
 /** Hero w stylu Apple: duży, wyśrodkowany nagłówek + showreel w „ramce ekranu”. */
