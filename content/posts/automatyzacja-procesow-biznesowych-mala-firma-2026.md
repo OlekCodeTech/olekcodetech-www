@@ -76,6 +76,8 @@ Naturalny wybór, jeśli firma już korzysta z Microsoft 365. Świetnie integruj
 
 ## Porównanie platform automatyzacji dla małych firm
 
+Szczegółowe zestawienie z aktualnymi cennikami i przykładem liczbowym znajdziesz w osobnym wpisie: [Make, n8n czy Zapier – porównanie platform automatyzacji](/make-n8n-zapier-porownanie-platform-automatyzacji/).
+
 | | Make | n8n | Zapier | Power Automate |
 |---|---|---|---|---|
 | Dla kogo | małe firmy na start, marketing, e-commerce | firmy dbające o dane, większa skala | narzędzia anglojęzyczne, mała skala | firmy pracujące w Microsoft 365 |
@@ -94,6 +96,8 @@ Naturalny wybór, jeśli firma już korzysta z Microsoft 365. Świetnie integruj
 Gdy żadna platforma nie obsługuje Twojego systemu albo proces jest zbyt złożony, lepiej sprawdzi się [integracja API pisana w kodzie](/integracje-api-crm-erp/) – szczegóły wdrożeń na platformach opisujemy na stronie [automatyzacja n8n i Make](/automatyzacja-n8n-make/).
 
 ## Ile kosztuje automatyzacja procesów biznesowych?
+
+Składniki ceny rozpisujemy dokładniej we wpisie [ile kosztuje automatyzacja procesów w firmie](/ile-kosztuje-automatyzacja-procesow-w-firmie/), a sposób liczenia zwrotu – w tekście [czy automatyzacja się opłaca w małej firmie](/czy-automatyzacja-sie-oplaca-w-malej-firmie/).
 
 To pytanie pada zawsze jako pierwsze. Odpowiedź: **znacznie mniej, niż większość przedsiębiorców zakłada**. Realne widełki w 2026 roku:
 
