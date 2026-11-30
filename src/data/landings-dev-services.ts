@@ -148,15 +148,15 @@ export const devServiceLandings: LandingPage[] = [
     slug: "automatyzacja-pracy-biurowej",
     kind: "service",
     parent: "automatyzacja-procesow-biznesowych",
-    calculator: true,
+    integrations: true,
     title: "Automatyzacja pracy biurowej – powtarzalne czynności oddajcie programowi",
     metaTitle: "Automatyzacja pracy biurowej w firmie – OlekCodeTech",
     metaDescription:
-      "Automatyzacja pracy biurowej: przepisywanie danych, raporty PDF i Excel, pobieranie danych ze stron, powiadomienia. Policz opłacalność w kalkulatorze.",
+      "Automatyzacja pracy biurowej: przepisywanie danych, raporty PDF i Excel, pobieranie danych ze stron, powiadomienia. Stała wycena po bezpłatnej konsultacji.",
     eyebrow: "Automatyzacja biura",
     lead: [
       "Automatyzacja pracy biurowej polega na tym, że powtarzalne czynności wykonywane przy komputerze – przepisywanie danych, zbieranie informacji ze stron, przygotowywanie raportów, wysyłanie powiadomień – przejmuje program. Jest dla firm, w których pracownicy codziennie lub co tydzień robią to samo, według tych samych reguł, i tracą na to czas potrzebny do ważniejszych zadań.",
-      "W OlekCodeTech piszemy takie programy na zamówienie: od prostych połączeń w n8n i Make po własne skrypty w Pythonie i Node.js, które logują się do portali, pobierają dane i generują gotowe dokumenty. Niżej opisujemy, co da się zautomatyzować, jak to wycenić i jak sprawdzić w kalkulatorze, czy to się opłaca.",
+      "W OlekCodeTech piszemy takie programy na zamówienie: od prostych połączeń w n8n i Make po własne skrypty w Pythonie i Node.js, które logują się do portali, pobierają dane i generują gotowe dokumenty. Niżej opisujemy, co da się zautomatyzować, jak to wycenić i jak sprawdzić, czy to się opłaca.",
     ],
     sections: [
       {
@@ -209,7 +209,7 @@ export const devServiceLandings: LandingPage[] = [
       },
       {
         title: "Jak policzyć, czy automatyzacja się opłaca",
-        text: "Opłacalność automatyzacji da się policzyć przed startem, na Waszych liczbach. Wzór jest prosty: liczba godzin, które czynność zajmuje dziennie, razy liczba osób, które ją wykonują, razy koszt godziny pracy, razy liczba dni roboczych w miesiącu. Wynik to miesięczny koszt ręcznej pracy, który porównujecie z jednorazowym kosztem napisania programu i niewielkim kosztem jego utrzymania. Niżej na tej stronie znajdziecie kalkulator, który liczy to za Was – wystarczy wpisać swoje wartości. Do rachunku warto dodać rzeczy, których wzór nie pokazuje: pomyłki przy przepisywaniu, opóźnione raporty, zastępstwa w czasie urlopów i to, że program pracuje także w nocy oraz w weekendy. Jeśli rachunek wychodzi na granicy opłacalności, zwykle lepiej zacząć od innej, częściej wykonywanej czynności.",
+        text: "Opłacalność automatyzacji da się policzyć przed startem, na Waszych liczbach. Wzór jest prosty: liczba godzin, które czynność zajmuje dziennie, razy liczba osób, które ją wykonują, razy koszt godziny pracy, razy liczba dni roboczych w miesiącu. Wynik to miesięczny koszt ręcznej pracy, który porównujecie z jednorazowym kosztem napisania programu i niewielkim kosztem jego utrzymania. Do rachunku warto dodać rzeczy, których wzór nie pokazuje: pomyłki przy przepisywaniu, opóźnione raporty, zastępstwa w czasie urlopów i to, że program pracuje także w nocy oraz w weekendy. Jeśli rachunek wychodzi na granicy opłacalności, zwykle lepiej zacząć od innej, częściej wykonywanej czynności.",
         bullets: [
           "godziny dziennie poświęcane na daną czynność",
           "liczba osób, które ją wykonują",
@@ -235,7 +235,7 @@ export const devServiceLandings: LandingPage[] = [
     faq: [
       {
         q: "Czy automatyzacja opłaca się w małej firmie?",
-        a: "Często tak, bo w małej firmie każda godzina pracownika jest bardziej odczuwalna. Wystarczy jedna czynność wykonywana codziennie, żeby rachunek zaczął się spinać. Policzcie to wzorem: godziny dziennie razy liczba osób, razy koszt godziny, razy dni robocze. Na tej stronie jest kalkulator, który zrobi to za Was. Jeśli wynik wyjdzie niski, powiemy uczciwie, że automatyzacja w tym miejscu nie ma sensu.",
+        a: "Często tak, bo w małej firmie każda godzina pracownika jest bardziej odczuwalna. Wystarczy jedna czynność wykonywana codziennie, żeby rachunek zaczął się spinać. Policzcie to wzorem: godziny dziennie razy liczba osób, razy koszt godziny, razy dni robocze. Możemy też policzyć to razem na bezpłatnej konsultacji. Jeśli wynik wyjdzie niski, powiemy uczciwie, że automatyzacja w tym miejscu nie ma sensu.",
       },
       {
         q: "Ile kosztuje automatyzacja pracy biurowej?",

@@ -46,8 +46,8 @@ export type LandingPage = {
   faqLead?: string;
   /** Krótka etykieta do nawigacji, okruszków i stopki, np. "Programista Wieluń" */
   navLabel?: string;
-  /** Pokaż kalkulator opłacalności automatyzacji pod treścią */
-  calculator?: boolean;
+  /** Pokaż pasek integracji (systemy, z którymi łączymy) pod treścią */
+  integrations?: boolean;
   /**
    * Podstrona produktu InsERT (wymagania sieci partnerskiej): H1 = "Nazwa - przeznaczenie",
    * <title> = "H1 | OlekCodeTech", każdy nagłówek h2 zawiera nazwę produktu, adres = sam slug produktu.

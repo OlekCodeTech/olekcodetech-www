@@ -16,7 +16,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Wieluń",
-    calculator: true,
+    integrations: true,
     title: "Programista Wieluń – oprogramowanie na zamówienie, automatyzacje i integracje dla firm",
     metaTitle: "Programista Wieluń – programy dla firm | OlekCodeTech",
     metaDescription:
@@ -79,7 +79,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
       {
         title: "Ile kosztuje program na zamówienie i kiedy się zwraca",
-        text: "Nie podajemy ceny z cennika, bo każdy program jest inny. Podajemy za to sposób liczenia, który możecie sprawdzić sami. Bierzemy czynność, którą chcecie usprawnić, i liczymy, ile godzin w miesiącu zajmuje dziś Waszym ludziom. Mnożymy to przez koszt godziny pracy i mamy kwotę, którą firma wydaje co miesiąc na ręczną robotę. Zestawiamy ją z wyceną i widać, po ilu miesiącach narzędzie się spłaci – możecie to wstępnie policzyć w kalkulatorze pod tekstem. Wycena jest stała i dostajecie ją po rozmowie. Zwykle proponujemy start od najmniejszego modułu, który daje odczuwalny efekt, a kolejne dokładamy etapami.",
+        text: "Nie podajemy ceny z cennika, bo każdy program jest inny. Podajemy za to sposób liczenia, który możecie sprawdzić sami. Bierzemy czynność, którą chcecie usprawnić, i liczymy, ile godzin w miesiącu zajmuje dziś Waszym ludziom. Mnożymy to przez koszt godziny pracy i mamy kwotę, którą firma wydaje co miesiąc na ręczną robotę. Zestawiamy ją z wyceną i widać, po ilu miesiącach narzędzie się spłaci. Wycena jest stała i dostajecie ją po rozmowie. Zwykle proponujemy start od najmniejszego modułu, który daje odczuwalny efekt, a kolejne dokładamy etapami.",
         bullets: [
           "Liczymy godziny ręcznej pracy razy koszt godziny pracownika",
           "Wycena ze stałą ceną – po rozmowie i obejrzeniu procesu",
@@ -156,7 +156,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Wieruszów",
-    calculator: true,
+    integrations: true,
     title: "Programista Wieruszów – programy na zamówienie i automatyzacje dla produkcji, transportu i handlu",
     metaTitle: "Programista Wieruszów – aplikacje dla firm | OlekCodeTech",
     metaDescription:
@@ -219,7 +219,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
       {
         title: "Ile kosztuje programista dla firmy z Wieruszowa i jak policzyć zwrot",
-        text: "Zamiast podawać cenę w ciemno, liczymy razem z Wami. Przykładowy tok rozumowania: ile osób zajmuje się daną czynnością, ile godzin w tygodniu im to zabiera i ile kosztuje firmę godzina ich pracy. Z tego wychodzi miesięczny koszt ręcznej roboty – często większy, niż się wydaje, bo dochodzą poprawki po pomyłkach. Tę kwotę porównujemy z wyceną programu i widać, kiedy inwestycja się zwróci. Wstępne obliczenie zrobicie w kalkulatorze poniżej. Wycenę ze stałą ceną dostajecie po rozmowie i wizycie w zakładzie. Projekt dzielimy na etapy, a pierwszy z nich to zawsze najmniejszy kawałek, który sam w sobie coś daje.",
+        text: "Zamiast podawać cenę w ciemno, liczymy razem z Wami. Przykładowy tok rozumowania: ile osób zajmuje się daną czynnością, ile godzin w tygodniu im to zabiera i ile kosztuje firmę godzina ich pracy. Z tego wychodzi miesięczny koszt ręcznej roboty – często większy, niż się wydaje, bo dochodzą poprawki po pomyłkach. Tę kwotę porównujemy z wyceną programu i widać, kiedy inwestycja się zwróci. Wycenę ze stałą ceną dostajecie po rozmowie i wizycie w zakładzie. Projekt dzielimy na etapy, a pierwszy z nich to zawsze najmniejszy kawałek, który sam w sobie coś daje.",
         bullets: [
           "Punkt wyjścia: godziny ręcznej pracy i koszt godziny pracownika",
           "Do rachunku doliczamy czas tracony na poprawianie pomyłek",
@@ -295,7 +295,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Kępno",
-    calculator: true,
+    integrations: true,
     title: "Programista Kępno – oprogramowanie dla producentów mebli, hurtowni i firm handlowych",
     metaTitle: "Programista Kępno – programy na zamówienie | OlekCodeTech",
     metaDescription:
@@ -358,7 +358,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
       {
         title: "Ile kosztuje oprogramowanie dla firmy z Kępna i kiedy się zwraca",
-        text: "Uczciwa odpowiedź brzmi: tyle, ile wynika z zakresu, a zakres poznajemy dopiero po rozmowie. Możemy natomiast pokazać, jak ocenić, czy to się opłaca. Policzcie, ile godzin tygodniowo biuro poświęca na przepisywanie zamówień, potwierdzenia i zestawienia. Pomnóżcie przez koszt godziny pracy. Dodajcie koszt reklamacji, które wynikły z pomyłki przy przepisywaniu. To jest kwota, z którą porównujemy wycenę – kalkulator pod tekstem zrobi ten rachunek za Was. Wycena ma stałą cenę i jest podzielona na etapy. Zaczynamy od najmniejszego modułu, który daje efekt – często jest to samo przyjmowanie zamówień – i dopiero potem rozbudowujemy system.",
+        text: "Uczciwa odpowiedź brzmi: tyle, ile wynika z zakresu, a zakres poznajemy dopiero po rozmowie. Możemy natomiast pokazać, jak ocenić, czy to się opłaca. Policzcie, ile godzin tygodniowo biuro poświęca na przepisywanie zamówień, potwierdzenia i zestawienia. Pomnóżcie przez koszt godziny pracy. Dodajcie koszt reklamacji, które wynikły z pomyłki przy przepisywaniu. To jest kwota, z którą porównujemy wycenę. Wycena ma stałą cenę i jest podzielona na etapy. Zaczynamy od najmniejszego modułu, który daje efekt – często jest to samo przyjmowanie zamówień – i dopiero potem rozbudowujemy system.",
         bullets: [
           "Rachunek: godziny przepisywania razy koszt godziny pracy",
           "W bilansie także koszt pomyłek i reklamacji",
@@ -435,7 +435,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Kluczbork",
-    calculator: true,
+    integrations: true,
     title: "Programista Kluczbork – aplikacje dla firm, automatyzacja biura i integracje programów",
     metaTitle: "Programista Kluczbork – systemy dla firm | OlekCodeTech",
     metaDescription:
@@ -498,7 +498,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
       {
         title: "Ile kosztuje program dla firmy i po jakim czasie się zwraca",
-        text: "Zamiast pytać „ile kosztuje program”, lepiej zacząć od pytania „ile kosztuje nas dzisiaj jego brak”. Wybieramy jeden proces i liczymy: ile godzin miesięcznie zabiera, ilu osobom i ile kosztuje godzina ich pracy. Wynik to miesięczny koszt ręcznej obsługi. Jeśli jest niski, mówimy otwarcie, że programu nie warto pisać albo że wystarczy prosta automatyzacja. Jeśli wysoki – zestawiamy go z wyceną i wychodzi czas zwrotu; kalkulator na tej stronie pozwala to oszacować. Wycenę ze stałą ceną przygotowujemy po rozmowie. Prace dzielimy na etapy i zaczynamy od najmniejszego modułu, który już sam przynosi korzyść.",
+        text: "Zamiast pytać „ile kosztuje program”, lepiej zacząć od pytania „ile kosztuje nas dzisiaj jego brak”. Wybieramy jeden proces i liczymy: ile godzin miesięcznie zabiera, ilu osobom i ile kosztuje godzina ich pracy. Wynik to miesięczny koszt ręcznej obsługi. Jeśli jest niski, mówimy otwarcie, że programu nie warto pisać albo że wystarczy prosta automatyzacja. Jeśli wysoki – zestawiamy go z wyceną i wychodzi czas zwrotu. Wycenę ze stałą ceną przygotowujemy po rozmowie. Prace dzielimy na etapy i zaczynamy od najmniejszego modułu, który już sam przynosi korzyść.",
         bullets: [
           "Najpierw koszt obecnej, ręcznej pracy – dopiero potem wycena",
           "Godziny w miesiącu razy koszt godziny pracy",
@@ -574,7 +574,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Sieradz",
-    calculator: true,
+    integrations: true,
     title: "Programista Sieradz – systemy na zamówienie, CRM i automatyzacje dla firm i instytucji",
     metaTitle: "Programista Sieradz – oprogramowanie dla firm | OlekCodeTech",
     metaDescription:
@@ -637,7 +637,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
       {
         title: "Ile kosztuje programista dla firmy z Sieradza i kiedy program się zwraca",
-        text: "Cenę programu wyznacza zakres, a zakres ustalamy z Wami – dlatego kwotę podajemy dopiero w wycenie, za to stałą. Opłacalność można natomiast oszacować od razu. Weźcie jedną powtarzalną czynność i policzcie, ile godzin w miesiącu zabiera wszystkim osobom, które się nią zajmują. Pomnóżcie to przez koszt godziny pracy. Jeżeli program lub automatyzacja ma zdjąć większość tych godzin, łatwo sprawdzić, po ilu miesiącach wydatek się zwróci. Kalkulator pod tekstem liczy to według tego samego wzoru. Projekt rozkładamy na etapy i zaczynamy od najmniejszego modułu, który daje efekt, żeby pierwsze korzyści pojawiły się szybko, a ryzyko było małe.",
+        text: "Cenę programu wyznacza zakres, a zakres ustalamy z Wami – dlatego kwotę podajemy dopiero w wycenie, za to stałą. Opłacalność można natomiast oszacować od razu. Weźcie jedną powtarzalną czynność i policzcie, ile godzin w miesiącu zabiera wszystkim osobom, które się nią zajmują. Pomnóżcie to przez koszt godziny pracy. Jeżeli program lub automatyzacja ma zdjąć większość tych godzin, łatwo sprawdzić, po ilu miesiącach wydatek się zwróci. Projekt rozkładamy na etapy i zaczynamy od najmniejszego modułu, który daje efekt, żeby pierwsze korzyści pojawiły się szybko, a ryzyko było małe.",
         bullets: [
           "Wzór: godziny miesięcznie razy koszt godziny pracy",
           "Wycena stała, przygotowana po rozmowie",

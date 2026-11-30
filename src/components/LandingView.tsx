@@ -14,7 +14,6 @@ import Reveal from "./Reveal";
 import JsonLd from "./JsonLd";
 import { Button, Card, CheckList, Container, SectionHeading } from "./ui";
 import { CtaBand, RelatedServices } from "./sections";
-import RoiCalculator from "./RoiCalculator";
 import IntegrationsStrip from "./IntegrationsStrip";
 import { AddToInquiry } from "./InquiryButtons";
 import { siteUrl } from "@/lib/utils";
@@ -203,21 +202,7 @@ export default function LandingView({ page }: { page: LandingPage }) {
         </section>
       )}
 
-      {page.calculator && (
-        <section className="border-t border-line/60 py-16 lg:py-24">
-          <Container>
-            <SectionHeading
-              eyebrow="Czy to się opłaca"
-              title="Policz, ile kosztuje ręczna praca"
-              lead="Ustaw trzy suwaki dla jednej powtarzalnej czynności w firmie. Zobaczysz, ile godzin i pieniędzy pochłania w skali roku – to punkt wyjścia do decyzji, czy warto ją oddać programowi."
-              className="mb-10"
-            />
-            <RoiCalculator />
-          </Container>
-        </section>
-      )}
-
-      {(isDev || page.calculator) && <IntegrationsStrip />}
+      {(isDev || page.integrations) && <IntegrationsStrip />}
 
       {isInsertHub && (
         <section className="border-t border-line/60 py-16 lg:py-24">

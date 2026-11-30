@@ -16,7 +16,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Wrocław",
-    calculator: true,
+    integrations: true,
     title:
       "Programista Wrocław – oprogramowanie na zamówienie, automatyzacje i integracje dla firm",
     metaTitle: "Programista Wrocław – programy dla firm | OlekCodeTech",
@@ -80,7 +80,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
       },
       {
         title: "Ile kosztuje program na zamówienie i kiedy się zwraca",
-        text: "Nie mamy cennika, bo każdy program jest inny – ale sposób liczenia jest zawsze ten sam. Na początku wspólnie sprawdzamy, ile godzin w miesiącu Wasi ludzie poświęcają na czynność, którą chcecie zautomatyzować, i mnożymy to przez koszt ich pracy. Tak powstaje kwota, którą firma traci dziś. Zestawiamy ją z wyceną i od razu widać, po jakim czasie inwestycja się zwróci – albo że się nie opłaca, i wtedy mówimy to wprost. Wycena ma stałą cenę za opisany zakres, a większe projekty dzielimy na etapy. Zaczynamy od najmniejszego modułu, który daje realny efekt. Wstępny rachunek możecie zrobić sami w kalkulatorze na dole strony.",
+        text: "Nie mamy cennika, bo każdy program jest inny – ale sposób liczenia jest zawsze ten sam. Na początku wspólnie sprawdzamy, ile godzin w miesiącu Wasi ludzie poświęcają na czynność, którą chcecie zautomatyzować, i mnożymy to przez koszt ich pracy. Tak powstaje kwota, którą firma traci dziś. Zestawiamy ją z wyceną i od razu widać, po jakim czasie inwestycja się zwróci – albo że się nie opłaca, i wtedy mówimy to wprost. Wycena ma stałą cenę za opisany zakres, a większe projekty dzielimy na etapy. Zaczynamy od najmniejszego modułu, który daje realny efekt.",
         bullets: [
           "Liczymy godziny ręcznej pracy i ich koszt dla firmy",
           "Wycena ze stałą ceną po rozmowie – nie stawka godzinowa",
@@ -157,7 +157,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Oleśnica",
-    calculator: true,
+    integrations: true,
     title: "Programista Oleśnica – programy na zamówienie i automatyzacje dla firm produkcyjnych i handlowych",
     metaTitle: "Programista Oleśnica – programy dla firm | OlekCodeTech",
     metaDescription:
@@ -219,13 +219,12 @@ export const devCityLandingsWroclaw: LandingPage[] = [
       },
       {
         title: "Ile kosztuje program dla firmy i po jakim czasie się zwraca",
-        text: "Zanim padnie jakakolwiek kwota, robimy prosty rachunek. Pytamy, kto i jak długo wykonuje dziś daną czynność ręcznie – na przykład dwie osoby po godzinie dziennie. Mnożymy te godziny przez koszt pracy i wychodzi, ile firma płaci co miesiąc za przepisywanie. Dopiero do tego przykładamy wycenę programu. Jeśli zwrot wypada po rozsądnym czasie, jest o czym rozmawiać; jeśli nie, proponujemy mniejszy zakres albo odradzamy. Cena w wycenie jest stała i dotyczy opisanego zakresu, więc nie rośnie w trakcie prac. Większe pomysły dzielimy na etapy i zaczynamy od modułu, który najszybciej odciąży ludzi. Kalkulator pod tekstem pozwala policzyć to wstępnie samodzielnie.",
+        text: "Zanim padnie jakakolwiek kwota, robimy prosty rachunek. Pytamy, kto i jak długo wykonuje dziś daną czynność ręcznie – na przykład dwie osoby po godzinie dziennie. Mnożymy te godziny przez koszt pracy i wychodzi, ile firma płaci co miesiąc za przepisywanie. Dopiero do tego przykładamy wycenę programu. Jeśli zwrot wypada po rozsądnym czasie, jest o czym rozmawiać; jeśli nie, proponujemy mniejszy zakres albo odradzamy. Cena w wycenie jest stała i dotyczy opisanego zakresu, więc nie rośnie w trakcie prac. Większe pomysły dzielimy na etapy i zaczynamy od modułu, który najszybciej odciąży ludzi.",
         bullets: [
           "Rachunek: godziny ręcznej pracy razy koszt pracownika",
           "Stała cena za opisany zakres, bez dopłat w trakcie",
           "Etapy – płacicie za kolejne działające części",
           "Pierwszy moduł to ten, który daje najszybszy efekt",
-          "Kalkulator opłacalności na dole strony",
         ],
       },
       {
@@ -295,7 +294,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Oława",
-    calculator: true,
+    integrations: true,
     title: "Programista Oława – oprogramowanie dla firm produkcyjnych, transportowych i usługowych",
     metaTitle: "Programista Oława – oprogramowanie dla firm | OlekCodeTech",
     metaDescription:
@@ -433,7 +432,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Trzebnica",
-    calculator: true,
+    integrations: true,
     title: "Programista Trzebnica – aplikacje, rezerwacje i automatyzacje dla lokalnych firm",
     metaTitle: "Programista Trzebnica – aplikacje dla firm | OlekCodeTech",
     metaDescription:
@@ -571,7 +570,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
     parent: "aplikacje-dedykowane",
     topic: "dev",
     navLabel: "Programista Środa Śląska",
-    calculator: true,
+    integrations: true,
     title: "Programista Środa Śląska – systemy dla logistyki, magazynów i produkcji oraz integracje sprzedaży",
     metaTitle: "Programista Środa Śląska – programy dla firm | OlekCodeTech",
     metaDescription:
@@ -633,7 +632,7 @@ export const devCityLandingsWroclaw: LandingPage[] = [
       },
       {
         title: "Ile kosztuje system na zamówienie i kiedy inwestycja się zwraca",
-        text: "W firmach, w których pracuje się na zmiany, rachunek jest wyjątkowo czytelny. Sprawdzamy, ile osób i przez ile godzin na zmianę zajmuje się przepisywaniem, uzgadnianiem i szukaniem informacji. Mnożymy to przez koszt pracy i liczbę dni roboczych – tyle kosztuje ręczny obieg danych. Jeśli chcecie, bierzemy też pod uwagę skutki pomyłek, na przykład błędnie wydany towar, choć opieramy się wtedy wyłącznie na Waszych danych. Wycenę przygotowujemy po rozmowie i ma ona stałą cenę za uzgodniony zakres. Duże systemy rozkładamy na etapy, a pierwszym jest najmniejszy moduł, który sam w sobie daje efekt. Kalkulator na dole strony pozwala wstępnie policzyć zwrot.",
+        text: "W firmach, w których pracuje się na zmiany, rachunek jest wyjątkowo czytelny. Sprawdzamy, ile osób i przez ile godzin na zmianę zajmuje się przepisywaniem, uzgadnianiem i szukaniem informacji. Mnożymy to przez koszt pracy i liczbę dni roboczych – tyle kosztuje ręczny obieg danych. Jeśli chcecie, bierzemy też pod uwagę skutki pomyłek, na przykład błędnie wydany towar, choć opieramy się wtedy wyłącznie na Waszych danych. Wycenę przygotowujemy po rozmowie i ma ona stałą cenę za uzgodniony zakres. Duże systemy rozkładamy na etapy, a pierwszym jest najmniejszy moduł, który sam w sobie daje efekt.",
         bullets: [
           "Liczymy osoby, godziny i zmiany przy ręcznym obiegu danych",
           "Koszt pomyłek – na podstawie Waszych danych",

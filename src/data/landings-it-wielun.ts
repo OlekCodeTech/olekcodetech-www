@@ -440,7 +440,7 @@ export const itWielunLandings: LandingPage[] = [
     parent: "automatyzacja-procesow-biznesowych",
     topic: "it",
     navLabel: "Automatyzacja i AI Wieluń",
-    calculator: true,
+    integrations: true,
     title: "Automatyzacja procesów i wdrożenia AI Wieluń – mniej ręcznej pracy w firmie",
     metaTitle: "Automatyzacja i AI dla firm Wieluń | OlekCodeTech",
     metaDescription:
@@ -515,11 +515,10 @@ export const itWielunLandings: LandingPage[] = [
       },
       {
         title: "Automatyzacja firm Wieluń – od czego zacząć i jak policzyć opłacalność",
-        text: "Zaczynamy od jednego procesu, nie od rewolucji. Wybieramy czynność, która zabiera najwięcej czasu, i liczymy: ile godzin w miesiącu, ilu osobom, przy jakim koszcie godziny pracy. Wynik to kwota, którą firma co miesiąc wydaje na ręczną robotę. Możecie to wstępnie oszacować sami w kalkulatorze opłacalności, który znajduje się niżej na tej stronie. Jeśli rachunek wychodzi słabo, powiemy, że nie warto. Jeśli dobrze – po bezpłatnej konsultacji dostajecie wycenę ze stałą ceną i terminem. Najpierw robimy pilotaż na prawdziwych danych, w ograniczonym zakresie, i sprawdzamy, czy oszczędność jest faktyczna. Dopiero potem rozszerzamy rozwiązanie na kolejne procesy. Scenariusze, kod i dostępy należą do Was.",
+        text: "Zaczynamy od jednego procesu, nie od rewolucji. Wybieramy czynność, która zabiera najwięcej czasu, i liczymy: ile godzin w miesiącu, ilu osobom, przy jakim koszcie godziny pracy. Wynik to kwota, którą firma co miesiąc wydaje na ręczną robotę. Jeśli rachunek wychodzi słabo, powiemy, że nie warto. Jeśli dobrze – po bezpłatnej konsultacji dostajecie wycenę ze stałą ceną i terminem. Najpierw robimy pilotaż na prawdziwych danych, w ograniczonym zakresie, i sprawdzamy, czy oszczędność jest faktyczna. Dopiero potem rozszerzamy rozwiązanie na kolejne procesy. Scenariusze, kod i dostępy należą do Was.",
         bullets: [
           "Jeden proces na początek – ten, który zabiera najwięcej czasu",
           "Rachunek: godziny w miesiącu razy koszt godziny pracy",
-          "Kalkulator opłacalności niżej na stronie",
           "Bezpłatna konsultacja 30 minut i wycena ze stałą ceną",
           "Pilotaż na prawdziwych danych przed pełnym wdrożeniem",
           "Scenariusze, kod i dostępy należą do klienta",
@@ -537,7 +536,7 @@ export const itWielunLandings: LandingPage[] = [
       },
       {
         q: "Od czego zacząć automatyzację w małej firmie?",
-        a: "Od jednej czynności, która najbardziej męczy i regularnie się powtarza. Zapiszcie przez tydzień, ile czasu zajmuje i ilu osobom. To wystarczy, żeby policzyć, czy automatyzacja się opłaca – pomoże w tym kalkulator na tej stronie. Potem robimy pilotaż w małym zakresie. Gdy się sprawdzi, przechodzimy do kolejnego procesu.",
+        a: "Od jednej czynności, która najbardziej męczy i regularnie się powtarza. Zapiszcie przez tydzień, ile czasu zajmuje i ilu osobom. To wystarczy, żeby policzyć, czy automatyzacja się opłaca. Potem robimy pilotaż w małym zakresie. Gdy się sprawdzi, przechodzimy do kolejnego procesu.",
       },
       {
         q: "Czy AI może odpowiadać na maile i pytania klientów za pracownika?",
