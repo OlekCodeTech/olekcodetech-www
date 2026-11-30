@@ -8,7 +8,7 @@ import { site } from "./site";
 export const homeFaq: Faq[] = [
   {
     q: "Czym zajmuje się OlekCodeTech?",
-    a: "OlekCodeTech to firma technologiczna z Wielunia. Tworzymy strony internetowe i sklepy WooCommerce, budujemy aplikacje dedykowane (CRM, panele klienta, systemy rezerwacji, oprogramowanie dla transportu), wdrażamy automatyzacje i integracje systemów, sprzedajemy i wdrażamy programy InsERT oraz prowadzimy stałą obsługę informatyczną firm.",
+    a: "OlekCodeTech to firma technologiczna z Wielunia, działająca od 2019 roku. Tworzymy strony internetowe i sklepy WooCommerce, budujemy aplikacje dedykowane (CRM, panele klienta, systemy rezerwacji, oprogramowanie dla transportu), wdrażamy automatyzacje i integracje systemów, sprzedajemy i wdrażamy programy InsERT oraz prowadzimy stałą obsługę informatyczną firm.",
   },
   {
     q: "Gdzie działa OlekCodeTech?",

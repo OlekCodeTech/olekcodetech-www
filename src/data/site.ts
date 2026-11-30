@@ -23,7 +23,8 @@ export const site = {
     facebook: "https://www.facebook.com/olekcodetech/",
     instagram: "https://www.instagram.com/olek_codetech/",
   },
-  founded: "2020",
+  /** Rok rozpoczęcia działalności – jedno źródło dla treści, danych strukturalnych i llms.txt. */
+  founded: "2019",
 } as const;
 
 export type NavItem = { label: string; href: string; children?: { label: string; href: string; short: string }[] };

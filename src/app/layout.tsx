@@ -52,7 +52,7 @@ const orgJsonLd = {
   sameAs: [site.social.facebook, site.social.instagram],
   priceRange: "$$",
   founder: { "@type": "Person", "@id": `${siteUrl}/o-nas/#piotr-olek`, name: "Piotr Olek", sameAs: ["https://www.linkedin.com/in/piotrolek/"] },
-  foundingDate: "2019",
+  foundingDate: site.founded,
   areaServed: [
     { "@type": "Country", name: "Polska" },
     ...["Wieluń", "Sieradz", "Wieruszów", "Kępno", "Kluczbork", "Zduńska Wola", "Łódź", "Częstochowa", "Wrocław", "Oleśnica", "Oława", "Trzebnica", "Środa Śląska"].map((name) => ({ "@type": "City", name })),
