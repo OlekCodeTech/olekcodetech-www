@@ -53,7 +53,7 @@ export const nav: NavItem[] = [
 
 export const stats = [
   { value: 50, suffix: "+", label: "Zrealizowanych projektów IT", sub: "strony WWW, sklepy, systemy, automatyzacje" },
-  { value: 19, suffix: "", label: "Opinii w Google", sub: "średnia ocen 5,0 na 5" },
+  { value: 5, suffix: ",0", label: "Średnia ocen w Google", sub: "na podstawie opinii klientów" },
   { value: 7, suffix: "+", label: "Lat doświadczenia w IT", sub: "projektowanie, automatyzacja, systemy" },
   { value: 30, suffix: " min", label: "Bezpłatna konsultacja", sub: "na start, bez zobowiązań" },
 ];

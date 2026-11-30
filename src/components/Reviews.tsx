@@ -15,14 +15,14 @@ function Stars() {
 
 /** Opinie klientów z Profilu Firmy w Google – prawdziwe cytaty, z linkiem do źródła. */
 export default function Reviews({ limit = 6 }: { limit?: number }) {
-  const { rating, count, checked, url, items } = googleReviews;
+  const { rating, checked, url, items } = googleReviews;
   return (
     <section className="py-16 lg:py-24">
       <Container>
         <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
           <SectionHeading
             eyebrow="Opinie klientów"
-            title={`${rating} na 5 w Google – ${count} opinii`}
+            title={`${rating} na 5 w opiniach Google`}
             lead="Cytaty pochodzą z naszej wizytówki Google. Każdą opinię można sprawdzić u źródła."
           />
           <a
