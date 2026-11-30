@@ -5,8 +5,10 @@ import Hero from "@/components/Hero";
 import ClientsMarquee from "@/components/ClientsMarquee";
 import { cases } from "@/data/cases";
 import PortfolioGrid from "@/components/PortfolioGrid";
-import { AboutTeaser, BlogTeaser, CtaBand, KeywordMarquee, Process, ServicesGrid, StatsBand } from "@/components/sections";
-import { FeatureTiles, ShowcaseTile, Statement } from "@/components/home";
+import { AboutTeaser, BlogTeaser, CtaBand, ServicesGrid, StatsBand } from "@/components/sections";
+import Faq from "@/components/Faq";
+import { homeFaq } from "@/data/home-faq";
+import { Statement } from "@/components/home";
 import { Button, Container, SectionHeading } from "@/components/ui";
 import { portfolio } from "@/data/portfolio";
 import InsertPartner from "@/components/InsertPartner";
@@ -39,10 +41,8 @@ export default function HomePage() {
       <ClientsMarquee />
       <InsertPartner />
       <Statement />
-      <ShowcaseTile />
-      <FeatureTiles />
 
-      <section className="py-24 sm:py-32">
+      <section className="pb-16 lg:pb-24">
         <Container>
           <SectionHeading
             eyebrow="Kompleksowe podejście do IT"
@@ -55,7 +55,6 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <KeywordMarquee />
       <StatsBand />
 
       <section className="py-16 lg:py-24">
@@ -73,9 +72,9 @@ export default function HomePage() {
 
 
       <AboutTeaser />
-      <Process />
       <BlogTeaser posts={posts} />
-      <CtaBand />
+      <Faq items={homeFaq} title="OlekCodeTech w pigułce" eyebrow="Najczęstsze pytania" lead="Krótkie odpowiedzi dla osób, które trafiają do nas pierwszy raz." />
+      <CtaBand video={false} />
     </>
   );
 }

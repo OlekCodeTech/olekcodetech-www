@@ -4,19 +4,19 @@ import { useEffect, useRef, useState } from "react";
 
 type Props = { value: number; suffix?: string; duration?: number; className?: string };
 
-/** Licznik animowany od 0 do wartości, startuje gdy element wjedzie w widok. */
+/**
+ * Licznik animowany od 0 do wartości, startuje gdy element wjedzie w widok.
+ * W HTML z serwera od razu jest wartość docelowa – roboty wyszukiwarek i modeli AI nie widzą „0+”.
+ */
 export default function CountUp({ value, suffix = "", duration = 1600, className }: Props) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [n, setN] = useState(0);
+  const [n, setN] = useState(value);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || !("IntersectionObserver" in window)) {
-      setN(value);
-      return;
-    }
+    if (reduce || !("IntersectionObserver" in window)) return;
     let raf = 0;
     const io = new IntersectionObserver(
       (entries) => {
