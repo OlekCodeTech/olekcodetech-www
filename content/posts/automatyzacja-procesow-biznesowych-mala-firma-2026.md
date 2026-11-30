@@ -1,12 +1,12 @@
 ---
 title: "Automatyzacja procesów biznesowych w małej firmie – jak zacząć w 2026?"
 date: "2026-05-11"
-updated: "2026-10-16"
+updated: "2026-11-30"
 categories: ["Automatyzacje i integracje"]
 excerpt: "Automatyzacja procesów biznesowych w małej firmie – co warto zautomatyzować, ile to kosztuje, jakie narzędzia wybrać (Make, n8n, Zapier) i jak zacząć w 5 krokach."
 image: "/images/blog/MG-Recykling-7.webp"
-seoTitle: "Automatyzacja w małej firmie: koszty, narzędzia i jak zacząć"
-seoDescription: "Które procesy najłatwiej zautomatyzować w małej firmie, ile to kosztuje i co wybrać: Make, n8n czy Zapier. Plan wdrożenia w 5 krokach na 2026 rok."
+seoTitle: "Automatyzacja procesów w małej firmie: co, czym i za ile"
+seoDescription: "Co zautomatyzować najpierw w małej firmie, ile to kosztuje i co wybrać: Make, n8n czy Zapier? Przewodnik z planem wdrożenia w 5 krokach."
 faq:
   - q: "Jakie procesy najłatwiej zautomatyzować w małej firmie?"
     a: "Najszybciej zwracają się trzy: obsługa zapytań z formularza (lead trafia do CRM, klient dostaje potwierdzenie, handlowiec powiadomienie), fakturowanie po zamówieniu oraz przypomnienia i raporty wysyłane według harmonogramu. Mają jasne wejście i wyjście, dzieją się codziennie i nie wymagają decyzji człowieka, więc da się je uruchomić w kilka godzin."

@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   path: "/zapytanie-insert/",
   title: "Wycena programów InsERT – zapytanie ofertowe | OlekCodeTech",
-  description: "Wybierz programy InsERT (Subiekt, Rachmistrz, Rewizor, Gratyfikant, Gestor), podaj liczbę stanowisk i wyślij zapytanie. Wycenę z wdrożeniem przygotujemy w 1 dzień.",
+  description: "Wybierz programy InsERT (Subiekt, Rachmistrz, Rewizor, Gratyfikant, Gestor), podaj liczbę stanowisk i wyślij zapytanie. Wycena z wdrożeniem w 1 dzień.",
 });
 
 export default function InsertInquiryPage() {

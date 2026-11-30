@@ -117,9 +117,9 @@ export const appLandings: LandingPage[] = [
     kind: "service",
     parent: "aplikacje-dedykowane",
     title: "System CRM na zamówienie – dedykowany CRM dla firmy",
-    metaTitle: "System CRM na zamówienie – OlekCodeTech",
+    metaTitle: "CRM na zamówienie – dedykowany system CRM dla firmy",
     metaDescription:
-      "Budujemy dedykowany CRM dla firmy: klienci, zlecenia, dokumenty, zadania i integracje z księgowością, dopasowane do Waszego procesu. Umów bezpłatną konsultację.",
+      "CRM na zamówienie zamiast Excela i gotowych systemów: klienci, zlecenia, dokumenty i integracja z księgowością. Stała wycena, kod na własność.",
     eyebrow: "Dedykowany CRM",
     lead: [
       "Dedykowany system CRM budujemy wokół tego, jak Wasza firma faktycznie pracuje z klientem: od pierwszego kontaktu, przez zlecenie i dokumenty, po rozliczenie. Nie kopiujemy menu z popularnych CRM-ów, tylko odwzorowujemy Wasz proces, role i nazewnictwo.",

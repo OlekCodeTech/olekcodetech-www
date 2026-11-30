@@ -13,7 +13,8 @@ import Faq from "./Faq";
 import Reveal from "./Reveal";
 import JsonLd from "./JsonLd";
 import { Button, Card, CheckList, Container, SectionHeading } from "./ui";
-import { CtaBand, RelatedServices } from "./sections";
+import { BlogTeaser, CtaBand, RelatedServices } from "./sections";
+import { getAllPosts, postsForService } from "@/lib/posts";
 import IntegrationsStrip from "./IntegrationsStrip";
 import { AddToInquiry } from "./InquiryButtons";
 import { siteUrl } from "@/lib/utils";
@@ -47,15 +48,24 @@ export default function LandingView({ page }: { page: LandingPage }) {
   // Strony lokalne: ta sama usługa w innych miastach + druga usługa w tym samym mieście.
   const product = page.product;
   const isInsertHub = page.slug === "programy-insert-nexo";
+  // Produkty InsERT: sześć kolejnych programów z listy (cyklicznie), żeby każdy dostawał tyle samo linków.
+  const productIndex = insertProducts.findIndex((l) => l.slug === page.slug);
   const siblings = product
-    ? insertProducts.filter((l) => l.slug !== page.slug)
+    ? insertProducts.map((_, i) => insertProducts[(productIndex + 1 + i) % insertProducts.length]).filter((l) => l.slug !== page.slug)
     : !isCity
     ? landings.filter((l) => l.parent === page.parent && l.kind === "service" && l.slug !== page.slug && !l.product)
     : landings.filter((l) => l.kind === "city" && l.slug !== page.slug && topicOf(l) === topicOf(page));
   const sameCity = isCity ? landings.filter((l) => l.kind === "city" && l.city === page.city && l.slug !== page.slug) : [];
-  const seeAlso = [...sameCity.map(toLink), ...related, ...siblings.map(toLink)]
+  const seeAlso = [...sameCity.map(toLink), ...(product ? related.slice(0, 3) : related), ...siblings.map(toLink)]
     .filter((x, i, arr) => arr.findIndex((y) => y.href === x.href) === i)
-    .slice(0, 6);
+    .slice(0, product ? 9 : 6);
+  // Trzy wpisy z bloga: najpierw z kategorii tej usługi, potem pozostałe; przesunięcie zależne od adresu,
+  // żeby różne podstrony linkowały do różnych artykułów.
+  const topical = postsForService(page.parent);
+  const pool = [...topical, ...getAllPosts().filter((p) => !topical.some((t) => t.slug === p.slug))];
+  const shift = [...page.slug].reduce((a, c) => a + c.charCodeAt(0), 0);
+  const rotate = <T,>(arr: T[]) => (arr.length ? arr.map((_, i) => arr[(i + shift) % arr.length]) : arr);
+  const guides = product ? [] : [...rotate(topical), ...rotate(pool.slice(topical.length))].slice(0, 3);
   const ctaTitle = page.ctaTitle ? page.ctaTitle : product ? `Chcesz kupić lub wdrożyć ${product.name}?` : !isCity ? "Masz pytania dotyczące tej usługi?" : isDev ? `Szukasz programisty ${page.cityLocative}?` : `Szukasz firmy od stron internetowych ${page.cityLocative}?`;
   const faqLead = !isCity
     ? "Jeśli nie znajdziesz odpowiedzi, napisz – odpowiadamy w ciągu jednego dnia roboczego."
@@ -232,6 +242,9 @@ export default function LandingView({ page }: { page: LandingPage }) {
       )}
 
       <Faq items={page.faq} lead={page.faqLead ?? faqLead} title={product ? `${product.name} – najczęstsze pytania` : undefined} />
+
+      {/* Poradniki z bloga – nie na podstronach produktów InsERT (tam każdy h2 musi zawierać nazwę produktu). */}
+      {!product && <BlogTeaser posts={guides} eyebrow="Z bloga" title="Poradniki w tym temacie" />}
 
       {(seeAlso.length > 0) && (
         <section className="pb-8">

@@ -14,9 +14,9 @@ export const cityLandings: LandingPage[] = [
     kind: "city",
     parent: "stronywww-aplikacje",
     title: "Strony internetowe Wieluń – projektowanie stron i sklepów dla firm z Wielunia",
-    metaTitle: "Strony internetowe Wieluń – lokalna firma IT | OlekCodeTech",
+    metaTitle: "Strony internetowe Wieluń – tworzenie stron | OlekCodeTech",
     metaDescription:
-      "Strony WWW, sklepy WooCommerce i automatyzacje dla firm z Wielunia. Siedziba przy ul. Liliowej 3, spotkania na miejscu. Umów bezpłatną 30-min konsultację.",
+      "Tworzenie stron internetowych i sklepów WooCommerce dla firm z Wielunia. Od 2019 roku, biuro przy ul. Liliowej 3. Bezpłatna konsultacja 30 minut.",
     eyebrow: "Lokalnie · Wieluń i okolice",
     city: "Wieluń",
     cityLocative: "w Wieluniu",

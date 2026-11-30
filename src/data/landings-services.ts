@@ -871,7 +871,7 @@ export const serviceLandings: LandingPage[] = [
     title: "Pozycjonowanie stron Wieluń, Sieradz, Zduńska Wola i Wieruszów",
     metaTitle: "Pozycjonowanie stron Wieluń, Sieradz, Zduńska Wola",
     metaDescription:
-      "Pozycjonowanie stron i wizytówek Google dla firm z Wielunia, Sieradza, Zduńskiej Woli i Wieruszowa. Bezpłatna konsultacja i plan działań na dane z GSC.",
+      "Pozycjonowanie lokalne dla firm z Wielunia, Sieradza, Zduńskiej Woli i Wieruszowa: strona i wizytówka Google. Firma z Wielunia, bezpłatna konsultacja.",
     eyebrow: "Pozycjonowanie lokalne",
     lead: [
       "Prowadzimy pozycjonowanie stron i wizytówek Google dla firm z Wielunia, Sieradza, Zduńskiej Woli, Wieruszowa i okolicznych powiatów. Zaczynamy od sprawdzenia, na jakie frazy szukają Twoi klienci, gdzie dziś jesteś w Google i co blokuje wzrost – na danych z Google Search Console, a nie na przeczuciach.",

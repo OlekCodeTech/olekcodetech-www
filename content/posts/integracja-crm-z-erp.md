@@ -4,8 +4,8 @@ date: "2026-11-12"
 updated: "2026-11-12"
 categories: ["Automatyzacje i integracje"]
 excerpt: "Handlowcy pracują w CRM, magazyn i księgowość w ERP, a między nimi ktoś przepisuje dane ręcznie. Wyjaśniamy, jakie dane warto synchronizować, jakimi metodami łączy się systemy, od czego zależy koszt integracji i o co zapytać wykonawcę przed podpisaniem umowy."
-seoTitle: "Integracja CRM z ERP – koszt, etapy, wykonawca"
-seoDescription: "Integracja CRM z ERP krok po kroku: jakie dane synchronizować, metody łączenia systemów, od czego zależy koszt i czas oraz jak wybrać wykonawcę integracji."
+seoTitle: "Integracja CRM z ERP: koszt, metody i wybór wykonawcy"
+seoDescription: "Ile kosztuje integracja CRM z ERP i ile trwa? Jakie dane synchronizować, jakimi metodami łączyć systemy i o co zapytać wykonawcę przed umową."
 image: "/images/blog/integracja-crm-z-erp.webp"
 faq:
   - q: "Ile kosztuje integracja CRM z ERP?"

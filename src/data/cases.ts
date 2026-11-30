@@ -47,7 +47,7 @@ export const cases: CaseStudy[] = [
     title: "Strona w Next.js, SEO lokalne i wizytówka Google dla firmy wykończeniowej DroBud",
     metaTitle: "DroBud – strona Next.js i SEO lokalne | Case study",
     metaDescription:
-      "Strona w Next.js dla firmy wykończeniowej DroBud z Wielunia: filmy z realizacji, wycena z plikami, rezerwacja osuszaczy i sprzątania, landingi 11 miast, wizytówka Google i materiały firmowe.",
+      "Strona w Next.js dla firmy wykończeniowej DroBud z Wielunia: filmy z realizacji, wycena z plikami, rezerwacje, landingi 11 miast i wizytówka Google.",
     portfolioTitle: "DroBud – kompleksowe wykończenia",
     image: "/images/portfolio/DroBud-case.webp",
     url: "https://drobudwielun.pl/",
@@ -96,7 +96,7 @@ export const cases: CaseStudy[] = [
       "Identyfikacja i strona WordPress dla Kancelarii Adwokackiej SZK",
     metaTitle: "Kancelaria Adwokacka SZK – logo i strona WP | Case study",
     metaDescription:
-      "Logo, księga znaku, papier firmowy, wizytówki i strona na własnym motywie WordPress dla Kancelarii Adwokackiej Julity Szataniak-Kulińskiej z Piaseczna i Wielunia.",
+      "Logo, księga znaku, papier firmowy, wizytówki i strona na własnym motywie WordPress dla Kancelarii Adwokackiej SZK z Piaseczna i Wielunia.",
     portfolioTitle: "Kancelaria Adwokacka SZK",
     image: "/images/portfolio/KancelariaSZK-case.webp",
     url: "https://kancelariaszk.pl/",
@@ -244,7 +244,7 @@ export const cases: CaseStudy[] = [
       "Strona restauracji weselnej z galerią par i filmami – Avocado Sieradz",
     metaTitle: "Restauracja Avocado – strona weselna w Next.js | Case study",
     metaDescription:
-      "Nowa strona Restauracji Avocado z Kuśni koło Sieradza: galeria par, filmy z sal, planer przyjęcia, rezerwacja domków online i przenosiny z Webflow bez utraty adresów.",
+      "Nowa strona Restauracji Avocado koło Sieradza: galeria par, filmy z sal, planer przyjęcia, rezerwacja domków i przenosiny z Webflow bez utraty adresów.",
     portfolioTitle: "Restauracja Avocado",
     url: "https://www.restauracjaavocado.pl/",
     type: "strona",

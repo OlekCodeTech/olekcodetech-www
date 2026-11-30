@@ -143,6 +143,11 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/zapytanie-insert/" className="text-body transition hover:text-cyan">
+                Wycena programów InsERT
+              </Link>
+            </li>
           </ul>
         </nav>
 

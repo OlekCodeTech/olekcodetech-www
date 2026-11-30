@@ -144,7 +144,7 @@ export default function InquiryCart({ products }: { products: InquiryProduct[] }
               {g.list.map((p) => (
                 <li key={p.slug} className="flex items-center gap-3 rounded-3xl border border-line bg-ink-2/60 p-3 pr-4">
                   <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-snow p-1.5">
-                    <Image src={p.image} alt="" width={56} height={56} className="h-full w-full object-contain" unoptimized />
+                    <Image src={p.image} alt={`${p.name} – program InsERT`} width={56} height={56} className="h-full w-full object-contain" unoptimized />
                   </span>
                   <span className="min-w-0 flex-1">
                     <Link href={`/${p.slug}/`} className="block font-display font-semibold text-snow transition hover:text-cyan">

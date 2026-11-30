@@ -15,6 +15,8 @@ export const site = {
     region: "łódzkie",
     country: "PL",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=ul.+Liliowa+3,+98-300+Wielu%C5%84",
+    /** Współrzędne ul. Liliowej w Wieluniu (OpenStreetMap, dokładność do ulicy). */
+    geo: { lat: 51.2344, lng: 18.5941 },
   },
   nip: "8322102213",
   krs: "0001210254",
