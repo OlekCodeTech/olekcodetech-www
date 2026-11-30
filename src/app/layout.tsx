@@ -27,6 +27,8 @@ export const metadata: Metadata = {
     images: [{ url: "/og/home.jpg", width: 1200, height: 630, alt: "OlekCodeTech – strony WWW, automatyzacje i obsługa IT" }],
   },
   twitter: { card: "summary_large_image" },
+  // Potwierdzenie własności w Bing Webmaster Tools – nie usuwać.
+  other: { "msvalidate.01": "F716FF3447FF5C9F4C16608BAF810544" },
   robots: noindex ? { index: false, follow: false } : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 
