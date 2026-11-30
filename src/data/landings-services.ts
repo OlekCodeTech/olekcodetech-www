@@ -954,7 +954,7 @@ export const serviceLandings: LandingPage[] = [
         a: "Zależy od liczby usług i miast, konkurencji oraz stanu strony. Po bezpłatnej konsultacji i wstępnej analizie dostajesz stałą miesięczną cenę z opisanym zakresem prac, bez ukrytych opłat i bez długich umów na start.",
       },
     ],
-    related: ["audyt-seo", "seo-techniczne", "strony-internetowe-wielun", "strony-internetowe-sieradz", "strony-internetowe-zdunska-wola"],
+    related: ["pozycjonowanie-stron-wielun", "pozycjonowanie-stron-sieradz", "pozycjonowanie-stron-zdunska-wola", "pozycjonowanie-stron-wieruszow", "audyt-seo", "seo-techniczne"],
     keywords: [
       "pozycjonowanie stron Wieluń",
       "pozycjonowanie Sieradz",

@@ -37,9 +37,10 @@ export type LandingPage = {
   /**
    * Temat strony lokalnej: "www" (strony internetowe + miasto, domyślnie)
    * "dev" (programista / oprogramowanie na zamówienie + miasto)
-   * albo "it" (pozostałe usługi lokalne: obsługa informatyczna, Microsoft 365, sklepy, automatyzacje).
+   * "it" (pozostałe usługi lokalne: obsługa informatyczna, Microsoft 365, sklepy, automatyzacje)
+   * albo "seo" (pozycjonowanie stron + miasto).
    */
-  topic?: "www" | "dev" | "it";
+  topic?: "www" | "dev" | "it" | "seo";
   /** Własny nagłówek końcowego wezwania do kontaktu (strony lokalne o usługach IT) */
   ctaTitle?: string;
   /** Własny wstęp do sekcji FAQ */
