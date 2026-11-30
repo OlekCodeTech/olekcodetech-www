@@ -36,9 +36,14 @@ export type LandingPage = {
   cityLocative?: string;
   /**
    * Temat strony lokalnej: "www" (strony internetowe + miasto, domyślnie)
-   * albo "dev" (programista / oprogramowanie na zamówienie + miasto).
+   * "dev" (programista / oprogramowanie na zamówienie + miasto)
+   * albo "it" (pozostałe usługi lokalne: obsługa informatyczna, Microsoft 365, sklepy, automatyzacje).
    */
-  topic?: "www" | "dev";
+  topic?: "www" | "dev" | "it";
+  /** Własny nagłówek końcowego wezwania do kontaktu (strony lokalne o usługach IT) */
+  ctaTitle?: string;
+  /** Własny wstęp do sekcji FAQ */
+  faqLead?: string;
   /** Krótka etykieta do nawigacji, okruszków i stopki, np. "Programista Wieluń" */
   navLabel?: string;
   /** Pokaż kalkulator opłacalności automatyzacji pod treścią */

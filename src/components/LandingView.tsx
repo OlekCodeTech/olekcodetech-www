@@ -57,7 +57,7 @@ export default function LandingView({ page }: { page: LandingPage }) {
   const seeAlso = [...sameCity.map(toLink), ...related, ...siblings.map(toLink)]
     .filter((x, i, arr) => arr.findIndex((y) => y.href === x.href) === i)
     .slice(0, 6);
-  const ctaTitle = product ? `Chcesz kupić lub wdrożyć ${product.name}?` : !isCity ? "Masz pytania dotyczące tej usługi?" : isDev ? `Szukasz programisty ${page.cityLocative}?` : `Szukasz firmy od stron internetowych ${page.cityLocative}?`;
+  const ctaTitle = page.ctaTitle ? page.ctaTitle : product ? `Chcesz kupić lub wdrożyć ${product.name}?` : !isCity ? "Masz pytania dotyczące tej usługi?" : isDev ? `Szukasz programisty ${page.cityLocative}?` : `Szukasz firmy od stron internetowych ${page.cityLocative}?`;
   const faqLead = !isCity
     ? "Jeśli nie znajdziesz odpowiedzi, napisz – odpowiadamy w ciągu jednego dnia roboczego."
     : isDev
@@ -246,7 +246,7 @@ export default function LandingView({ page }: { page: LandingPage }) {
         </section>
       )}
 
-      <Faq items={page.faq} lead={faqLead} title={product ? `${product.name} – najczęstsze pytania` : undefined} />
+      <Faq items={page.faq} lead={page.faqLead ?? faqLead} title={product ? `${product.name} – najczęstsze pytania` : undefined} />
 
       {(seeAlso.length > 0) && (
         <section className="pb-8">

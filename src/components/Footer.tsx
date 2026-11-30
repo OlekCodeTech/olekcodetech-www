@@ -4,7 +4,7 @@ import { MapPin, Phone, Mail } from "lucide-react";
 import { FacebookIcon, InstagramIcon } from "./SocialIcons";
 import { nav, site } from "@/data/site";
 import { services } from "@/data/services";
-import { cityLandings, devCityLandings, insertLandings } from "@/data/landings";
+import { cityLandings, devCityLandings, insertLandings, itWielunLandings } from "@/data/landings";
 import { Container } from "./ui";
 import Newsletter from "./Newsletter";
 
@@ -111,6 +111,19 @@ export default function Footer() {
           <h3 className="text-lg">Oprogramowanie na zamówienie lokalnie</h3>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
             {devCityLandings.map((l) => (
+              <li key={l.slug}>
+                <Link href={`/${l.slug}/`} className="text-body transition hover:text-cyan">
+                  {l.navLabel}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Usługi IT w Wieluniu" className="mt-8">
+          <h3 className="text-lg">Usługi IT w Wieluniu</h3>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
+            {itWielunLandings.map((l) => (
               <li key={l.slug}>
                 <Link href={`/${l.slug}/`} className="text-body transition hover:text-cyan">
                   {l.navLabel}
