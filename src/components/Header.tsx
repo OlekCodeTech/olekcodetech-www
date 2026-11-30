@@ -8,6 +8,7 @@ import { ChevronDown, Menu, X, ArrowUpRight, Phone } from "lucide-react";
 import { nav, site } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { Container } from "./ui";
+import { InquiryIndicator } from "./InquiryButtons";
 
 export default function Header() {
   const pathname = usePathname();
@@ -57,7 +58,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     className={cn(
-                      "inline-flex items-center gap-1 rounded-pill px-4 py-2 font-display text-[15px] font-medium transition hover:text-snow",
+                      "inline-flex items-center gap-1 whitespace-nowrap rounded-pill px-3 py-2 font-display text-[15px] font-medium transition hover:text-snow xl:px-4",
                       isActive(item.href) ? "text-snow" : "text-body",
                     )}
                   >
@@ -91,7 +92,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     className={cn(
-                      "inline-flex rounded-pill px-4 py-2 font-display text-[15px] font-medium transition hover:text-snow",
+                      "inline-flex whitespace-nowrap rounded-pill px-3 py-2 font-display text-[15px] font-medium transition hover:text-snow xl:px-4",
                       isActive(item.href) ? "text-snow" : "text-body",
                     )}
                   >
@@ -104,29 +105,33 @@ export default function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <a href={site.phoneHref} className="inline-flex items-center gap-2 font-display text-sm font-medium text-body transition hover:text-cyan">
+          <InquiryIndicator />
+          <a href={site.phoneHref} className="inline-flex items-center gap-2 whitespace-nowrap font-display text-sm font-medium text-body transition hover:text-cyan">
             <Phone className="h-4 w-4" />
             {site.phone}
           </a>
           <Link
             href="/kontakt/"
-            className="inline-flex items-center rounded-pill bg-cyan px-5 py-2.5 font-display text-sm font-semibold text-ink transition hover:bg-cyan-2 hover:shadow-glow"
+            className="inline-flex items-center whitespace-nowrap rounded-pill bg-cyan px-5 py-2.5 font-display text-sm font-semibold text-ink transition hover:bg-cyan-2 hover:shadow-glow"
           >
             Skontaktuj się z nami
           </Link>
         </div>
 
         {/* Mobile toggle */}
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          aria-label={open ? "Zamknij menu" : "Otwórz menu"}
-          className="relative z-50 inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-snow lg:hidden"
-        >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="relative z-50 flex items-center gap-2 lg:hidden">
+          <InquiryIndicator />
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Zamknij menu" : "Otwórz menu"}
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-snow"
+          >
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </Container>
 
       {/* Mobile menu */}

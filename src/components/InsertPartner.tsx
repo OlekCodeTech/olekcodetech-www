@@ -62,8 +62,8 @@ export default function InsertPartner() {
                   Programy InsERT nexo
                   <ArrowRight className="h-4 w-4" />
                 </Button>
-                <Button href="/wsparcie-it-dla-biur-rachunkowych/" variant="outline" size="lg">
-                  Wsparcie dla biur rachunkowych
+                <Button href="/zapytanie-insert/" variant="outline" size="lg">
+                  Poproś o wycenę
                 </Button>
               </div>
             </div>

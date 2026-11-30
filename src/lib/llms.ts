@@ -57,6 +57,8 @@ export function buildLlmsTxt() {
     "## Programy InsERT nexo i wsparcie dla księgowości",
     ...insertLandings.map(landingLink),
     "",
+    link("Zapytanie o wycenę programów InsERT", "/zapytanie-insert/", "wybór programów, liczba stanowisk i usług; wycena bez płatności online"),
+    "",
     "## Programy InsERT – opisy produktów",
     ...insertProducts.map(landingLink),
     "",

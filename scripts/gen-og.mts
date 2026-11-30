@@ -87,6 +87,7 @@ const cards: Card[] = [
   { path: "/oferta/", eyebrow: "Oferta", title: "Kompleksowe usługi IT dla firm – od strony WWW po stałą opiekę", image: "/images/services/Ulsugi-IT-WWW.webp" },
   { path: "/portfolio/", eyebrow: "Portfolio", title: "50+ realizacji: strony, sklepy, systemy i automatyzacje", image: "/images/hero/OlekCodeTech-Mockup-.webp" },
   { path: "/kontakt/", eyebrow: "Kontakt", title: "Porozmawiajmy o Twoim projekcie – bezpłatna konsultacja", image: "/images/piotr-olek.webp" },
+  { path: "/zapytanie-insert/", eyebrow: "Partner InsERT", title: "Wycena programów InsERT – wybierz programy i wyślij zapytanie" },
   { path: "/aktualnosci/", eyebrow: "Baza wiedzy IT", title: "Wiedza, technologia i praktyka IT dla firm", image: "/images/blog/Gemini_Generated_Image_kpqlgdkpqlgdkpql.webp" },
   ...services.map((s) => ({ path: `/${s.slug}/`, eyebrow: s.eyebrow, title: s.hero.title, image: s.image })),
   ...landings.map((l) => ({ path: `/${l.slug}/`, eyebrow: l.kind === "city" ? `Lokalnie · ${l.city}` : l.eyebrow, title: l.title.split(" – ")[0], image: pfImage(l.portfolio?.[0]) })),

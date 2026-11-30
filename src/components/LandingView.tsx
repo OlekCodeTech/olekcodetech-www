@@ -16,6 +16,7 @@ import { Button, Card, CheckList, Container, SectionHeading } from "./ui";
 import { CtaBand, RelatedServices } from "./sections";
 import RoiCalculator from "./RoiCalculator";
 import IntegrationsStrip from "./IntegrationsStrip";
+import { AddToInquiry } from "./InquiryButtons";
 import { siteUrl } from "@/lib/utils";
 
 const slugify = (s: string) =>
@@ -81,7 +82,14 @@ export default function LandingView({ page }: { page: LandingPage }) {
     <>
       <PageHero eyebrow={page.eyebrow} title={page.title} lead={page.lead} crumbs={crumbs} wide>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button href="/kontakt/" size="lg">
+          {product && <AddToInquiry slug={page.slug} name={product.name} />}
+          {isInsertHub && (
+            <Button href="/zapytanie-insert/" size="lg">
+              Wyceń programy InsERT
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          )}
+          <Button href="/kontakt/" size="lg" variant={product || isInsertHub ? "outline" : "primary"}>
             Bezpłatna konsultacja
             <ArrowRight className="h-4 w-4" />
           </Button>
@@ -113,6 +121,8 @@ export default function LandingView({ page }: { page: LandingPage }) {
                     Strona produktu u producenta
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
+                  <AddToInquiry slug={page.slug} name={product.name} size="md" className="mt-5 w-full" />
+                  <p className="mt-2 text-xs text-muted">Bez płatności – wyślesz prośbę o wycenę.</p>
                 </Card>
               )}
               <Card>
@@ -212,7 +222,13 @@ export default function LandingView({ page }: { page: LandingPage }) {
       {isInsertHub && (
         <section className="border-t border-line/60 py-16 lg:py-24">
           <Container>
-            <SectionHeading eyebrow="Oferta" title="Programy InsERT w naszej ofercie" lead="Każdy program ma u nas osobny opis: dla kogo jest, co potrafi i jak wygląda wdrożenie." className="mb-10" />
+            <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+              <SectionHeading eyebrow="Oferta" title="Programy InsERT w naszej ofercie" lead="Każdy program ma u nas osobny opis: dla kogo jest, co potrafi i jak wygląda wdrożenie." />
+              <Button href="/zapytanie-insert/" variant="outline">
+                Wybierz programy i poproś o wycenę
+                <ArrowRight className="h-4 w-4" />
+              </Button>
+            </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {insertProducts.map((l) => (
                 <Link key={l.slug} href={`/${l.slug}/`} className="group flex items-center gap-4 rounded-3xl border border-line bg-ink-2/60 p-4 transition hover:border-cyan/50">

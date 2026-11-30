@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/portfolio/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/aktualnosci/`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${siteUrl}/kontakt/`, lastModified: now, changeFrequency: "yearly", priority: 0.6 },
+    { url: `${siteUrl}/zapytanie-insert/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
   ];
 
   return [
