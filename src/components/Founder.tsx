@@ -19,7 +19,6 @@ export const founder = {
   facts: [
     { value: "7+", label: "lat w IT" },
     { value: "50+", label: "wdrożonych projektów" },
-    { value: "1", label: "osoba kontaktowa od A do Z" },
   ],
   skills: ["WordPress / WooCommerce", "React / Next.js", "Integracje API", "n8n / Make", "Microsoft 365 / Google Workspace", "SEO techniczne"],
 };
