@@ -59,7 +59,8 @@ export default function LandingView({ page }: { page: LandingPage }) {
   const sameCity = isCity ? landings.filter((l) => l.kind === "city" && l.city === page.city && l.slug !== page.slug) : [];
   const seeAlso = [...sameCity.map(toLink), ...(product ? related.slice(0, 3) : related), ...siblings.map(toLink)]
     .filter((x, i, arr) => arr.findIndex((y) => y.href === x.href) === i)
-    .slice(0, product ? 9 : 6);
+    // Strony lokalne mają do 9 pozycji: inaczej w Wieluniu komplet stron z tego samego miasta wypychał powiązane tematy.
+    .slice(0, product || isCity ? 9 : 6);
   // Trzy wpisy z bloga: najpierw z kategorii tej usługi, potem pozostałe; przesunięcie zależne od adresu,
   // żeby różne podstrony linkowały do różnych artykułów.
   const topical = postsForService(page.parent);
