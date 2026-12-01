@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Czysty Filtr – czyszczenie DPF Lubań",
+      "type": "strona",
+      "tags": "Strona Internetowa · własny motyw WordPress · cennik i baza wiedzy · SEO lokalne · Lubań",
+      "url": "https://czystyfiltr.pl/",
+      "image": "/images/portfolio/CzystyFiltr.webp"
+    },
+    {
       "title": "System TMS – OlekCodeTech × KOVERN",
       "type": "system",
       "tags": "System TMS · panel dyspozytora · plan załadunku · aplikacja kierowcy · Next.js · PostgreSQL",
