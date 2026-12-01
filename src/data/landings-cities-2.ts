@@ -219,7 +219,6 @@ export const cityLandings2: LandingPage[] = [
           "Przywrócenie strony z kopii po awarii",
           "Microsoft 365 / Google Workspace: poczta w domenie, pliki, kalendarze",
           "Automatyzacje n8n/Make: formularze, zamówienia, raporty",
-          "Jedna osoba kontaktowa do strony, poczty i automatyzacji",
         ],
       },
       {

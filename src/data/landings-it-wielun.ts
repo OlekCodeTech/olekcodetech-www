@@ -95,7 +95,6 @@ export const itWielunLandings: LandingPage[] = [
           "Abonament na stałą opiekę albo rozliczanie pojedynczych zgłoszeń",
           "Czas reakcji i zakres ustalone w umowie",
           "Pomoc zdalna oraz wizyty na miejscu w Wieluniu i okolicy",
-          "Jedna osoba kontaktowa, która zna Waszą firmę",
           "Dokumentacja, hasła i dostępy po stronie klienta",
         ],
       },

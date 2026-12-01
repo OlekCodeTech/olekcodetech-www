@@ -194,7 +194,6 @@ export const services: Service[] = [
       bullets: [
         "kod, dokumentacja i prawa autorskie przekazywane klientowi",
         "praca etapami z widocznymi efektami co kilka tygodni",
-        "jedna osoba kontaktowa od analizy po utrzymanie",
         "możliwość połączenia aplikacji ze stroną, sklepem i automatyzacjami",
       ],
     },

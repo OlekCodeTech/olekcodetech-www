@@ -209,7 +209,6 @@ export const seoCityLandings: LandingPage[] = [
           "Bezpłatna konsultacja 30 minut – zdalnie lub w Sieradzu",
           "Stała cena i zakres znane przed startem",
           "Raport miesięczny i plan na kolejny miesiąc",
-          "Jedna osoba do kontaktu",
         ],
       },
     ],
