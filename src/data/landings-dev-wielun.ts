@@ -128,10 +128,10 @@ export const devCityLandingsWielun: LandingPage[] = [
       },
     ],
     related: [
+      "programista-wieruszow",
       "strony-internetowe-wielun",
       "oprogramowanie-na-zamowienie",
       "automatyzacja-pracy-biurowej",
-      "programista-wieruszow",
       "programista-sieradz",
     ],
     keywords: [
@@ -157,10 +157,10 @@ export const devCityLandingsWielun: LandingPage[] = [
     topic: "dev",
     navLabel: "Programista Wieruszów",
     integrations: true,
-    title: "Programista Wieruszów – programy na zamówienie i automatyzacje dla produkcji, transportu i handlu",
-    metaTitle: "Programista Wieruszów – aplikacje dla firm | OlekCodeTech",
+    title: "Programista Wieruszów – programy na zamówienie, automatyzacje i integracje dla firm",
+    metaTitle: "Programista Wieruszów – programy dla firm | OlekCodeTech",
     metaDescription:
-      "Programista dla firm z Wieruszowa: systemy zleceń, automatyzacje i integracje sklepu z magazynem. Przyjeżdżamy z Wielunia. Umów bezpłatną konsultację.",
+      "Programista dla firm z Wieruszowa i powiatu: programy na zamówienie, automatyzacje, integracje sklepu z magazynem. Dojazd z Wielunia, konsultacja 30 min gratis.",
     eyebrow: "Lokalnie · Wieruszów i powiat wieruszowski",
     city: "Wieruszów",
     cityLocative: "w Wieruszowie",
@@ -229,6 +229,16 @@ export const devCityLandingsWielun: LandingPage[] = [
         ],
       },
       {
+        title: "Wieruszów i cały powiat wieruszowski – gdzie dojeżdżamy",
+        text: "Pracujemy z firmami z samego Wieruszowa i z pozostałych gmin powiatu: Bolesławca, Czastar, Galewic, Lututowa, Łubnic i Sokolnik. Wieluń i Wieruszów leżą przy tej samej trasie S8, więc dojazd do zakładu nie jest dla nas wyprawą – na pierwsze spotkanie, wdrożenie i szkolenie przyjeżdżamy osobiście. Bieżące sprawy załatwiamy zdalnie: pokaz nowego etapu na wideorozmowie, poprawka wgrana tego samego dnia, pomoc przez telefon. Dla firmy spoza Wieruszowa zasady są takie same jak dla tej z centrum miasta: bezpłatna rozmowa na start, wycena ze stałą ceną i jeden wykonawca od analizy po opiekę po wdrożeniu.",
+        bullets: [
+          "Wieruszów oraz gminy: Bolesławiec, Czastary, Galewice, Lututów, Łubnice, Sokolniki",
+          "Pierwsze spotkanie, wdrożenie i szkolenie na miejscu, w Waszej firmie",
+          "Bieżące ustalenia, pokazy i poprawki zdalnie",
+          "Te same warunki dla firm z miasta i z mniejszych miejscowości",
+        ],
+      },
+      {
         title: "Jak wygląda współpraca z firmą z Wieruszowa",
         text: "Pierwsza rozmowa jest bezpłatna i trwa około pół godziny – telefonicznie albo online. Jeśli temat ma sens, przyjeżdżamy do Wieruszowa; z Wielunia to ok. 35 km. Chcemy zobaczyć halę, magazyn i biuro, bo z samego opisu rzadko widać, gdzie naprawdę ucieka czas. Po wizycie dostajecie wycenę: zakres, stałą cenę i termin. Budujemy etapami, a po każdym pokazujemy działający fragment – u Was albo na wideorozmowie. Wdrożenie i szkolenie pracowników robimy na miejscu. Potem zapewniamy opiekę: poprawki, rozwój, kopie zapasowe. Kod i prawa autorskie przechodzą na Waszą firmę, więc program zostaje u Was niezależnie od dalszej współpracy z nami.",
         bullets: [
@@ -263,12 +273,21 @@ export const devCityLandingsWielun: LandingPage[] = [
         a: "To nie przeszkoda. Arkusze pokazują nam, jakie informacje są dla Was ważne i w jakiej kolejności je uzupełniacie. Na tej podstawie projektujemy program, w którym kilka osób pracuje naraz, a dane nie giną ani się nie dublują. Zawartość dotychczasowych arkuszy przenosimy do systemu, żeby zachować historię zleceń i klientów.",
       },
       {
+        q: "Czy pracujecie z firmami spoza Wieruszowa, z innych gmin powiatu?",
+        a: "Tak. Obsługujemy cały powiat wieruszowski: Bolesławiec, Czastary, Galewice, Lututów, Łubnice i Sokolniki. Do zakładu przyjeżdżamy tak samo jak do firm z miasta – na pierwsze spotkanie, wdrożenie i szkolenie – a bieżące sprawy prowadzimy zdalnie.",
+      },
+      {
+        q: "Czy oprócz programów robicie też strony internetowe dla firm z Wieruszowa?",
+        a: "Tak. Strony firmowe, sklepy internetowe i pozycjonowanie lokalne opisujemy na osobnych stronach dla Wieruszowa. Często łączymy jedno z drugim: sklep internetowy z programem magazynowym albo formularz na stronie z systemem zleceń, żeby zapytanie klienta od razu trafiało tam, gdzie ktoś się nim zajmie.",
+      },
+      {
         q: "Kto jest właścicielem kodu programu po wdrożeniu?",
         a: "Firma, która go zamówiła. Po zakończeniu i rozliczeniu projektu przekazujemy kod źródłowy, dostępy do serwera oraz prawa autorskie. Nie płacicie za licencje na stanowiska ani za liczbę użytkowników. Jeśli zechcecie, zostajemy przy projekcie jako opieka techniczna, ale nie jest to warunek korzystania z programu.",
       },
     ],
     related: [
       "strony-internetowe-wieruszow",
+      "pozycjonowanie-stron-wieruszow",
       "programista-wielun",
       "programista-kepno",
       "systemy-dla-firm-transportowych",
@@ -282,6 +301,8 @@ export const devCityLandingsWielun: LandingPage[] = [
       "aplikacje dla firm Wieruszów",
       "informatyk dla firm Wieruszów",
       "software house Wieruszów",
+      "programista powiat wieruszowski",
+      "integracje systemów Wieruszów",
     ],
     portfolio: ["RAV - Sklep elektryczny", "Wypożycz Sukienkę", "BIFOR"],
   },
@@ -548,6 +569,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     ],
     related: [
       "programista-kepno",
+      "programista-wieruszow",
       "programista-wroclaw",
       "automatyzacja-pracy-biurowej",
       "systemy-crm-dla-firm",
@@ -688,6 +710,7 @@ export const devCityLandingsWielun: LandingPage[] = [
     related: [
       "strony-internetowe-sieradz",
       "programista-wielun",
+      "programista-wieruszow",
       "systemy-crm-dla-firm",
       "automatyzacja-pracy-biurowej",
       "oprogramowanie-na-zamowienie",
