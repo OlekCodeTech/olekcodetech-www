@@ -249,10 +249,10 @@ export const cityLandings: LandingPage[] = [
     slug: "strony-internetowe-wieruszow",
     kind: "city",
     parent: "stronywww-aplikacje",
-    title: "Strony internetowe Wieruszów – strony i sklepy dla firm z Wieruszowa i okolic",
-    metaTitle: "Tworzenie stron www Wieruszów – OlekCodeTech",
+    title: "Strony internetowe Wieruszów – tworzenie i projektowanie stron www dla firm",
+    metaTitle: "Strony internetowe Wieruszów – tworzenie stron | OlekCodeTech",
     metaDescription:
-      "Strony WWW, sklepy internetowe i opieka IT dla firm z Wieruszowa. Z Wielunia to ok. 35 km – spotkanie u Was lub zdalnie. Umów bezpłatną 30-min konsultację.",
+      "Tworzenie i projektowanie stron internetowych dla firm z Wieruszowa: strony firmowe, sklepy, opieka nad stroną. Dojazd z Wielunia, wycena ze stałą ceną.",
     eyebrow: "Lokalnie · Wieruszów i powiat wieruszowski",
     city: "Wieruszów",
     cityLocative: "w Wieruszowie",
@@ -262,7 +262,7 @@ export const cityLandings: LandingPage[] = [
     ],
     sections: [
       {
-        title: "Strony internetowe dla firm z Wieruszowa",
+        title: "Tworzenie stron internetowych dla firm z Wieruszowa",
         text: "Dla firm z Wieruszowa budujemy strony na WordPressie z autorskim motywem, a tam, gdzie liczy się maksymalna szybkość – w Next.js. Zakładom produkcyjnym przygotowujemy katalogi produktów z parametrami, zdjęciami i formularzem zapytania ofertowego, a także wersje językowe, jeśli sprzedają za granicę. Firmom usługowym i budowlanym – strony z realizacjami i jasnym zakresem działania. Treści układamy tak, żeby strona była czytelna dla klienta i dla Google.",
         bullets: [
           "Strony dla producentów: katalog wyrobów, parametry, zapytanie ofertowe",
@@ -270,6 +270,28 @@ export const cityLandings: LandingPage[] = [
           "Strony dla firm budowlanych, stolarskich i instalacyjnych z galerią realizacji",
           "Proste strony wizytówkowe dla lokalnych usług",
           "Hosting, domena, SSL i poczta – skonfigurowane na start",
+        ],
+      },
+      {
+        title: "Projektowanie stron www Wieruszów – od układu po gotowy wygląd",
+        text: "Projekt strony zaczynamy od treści, nie od kolorów: ustalamy, kto ma na nią trafić, czego szuka i co ma zrobić – zadzwonić, wysłać zapytanie czy kupić. Na tej podstawie układamy podstrony i rysujemy makietę, którą akceptujecie przed kodowaniem. Wygląd projektujemy pod Waszą firmę, bez gotowych szablonów, i od razu w wersji na telefon, bo stamtąd przychodzi większość odwiedzin. Jeśli firma nie ma jeszcze logo ani spójnych materiałów, przygotowujemy też znak, księgę znaku i wzory wizytówek czy papieru firmowego, żeby strona i druk wyglądały jak jedna całość.",
+        bullets: [
+          "Układ podstron i makieta do akceptacji przed kodowaniem",
+          "Indywidualny projekt graficzny, bez gotowych szablonów",
+          "Wersja na telefon projektowana od początku",
+          "Logo, księga znaku i materiały firmowe, gdy są potrzebne",
+          "Teksty i zdjęcia ułożone tak, żeby prowadziły do kontaktu",
+        ],
+      },
+      {
+        title: "Webmaster dla firmy z Wieruszowa – opieka nad istniejącą stroną",
+        text: "Nie każda firma potrzebuje nowej strony. Często wystarczy ktoś, kto zajmie się tą, która już jest: wgra aktualizacje, poprawi błędy, dopisze podstronę, podmieni cennik albo zdjęcia. Przejmujemy opiekę także nad stronami zrobionymi przez innych wykonawców. Zaczynamy od sprawdzenia, w jakim stanie jest strona, hosting i kopie zapasowe, a potem mówimy wprost, co warto naprawić od razu, a co może poczekać. Gdy strona jest za stara, żeby ją sensownie łatać, proponujemy przebudowę z zachowaniem adresów, żeby nie stracić pozycji w Google.",
+        bullets: [
+          "Aktualizacje, kopie zapasowe i naprawa błędów",
+          "Zmiany treści, nowe podstrony, cenniki, galerie",
+          "Przejęcie strony po innym wykonawcy",
+          "Przeniesienie na inny hosting lub domenę",
+          "Przebudowa z zachowaniem adresów i pozycji w Google",
         ],
       },
       {
@@ -331,6 +353,18 @@ export const cityLandings: LandingPage[] = [
         a: "Cena zależy od zakresu – liczby podstron, katalogu produktów, wersji językowych, sklepu i integracji. Nie liczymy dopłaty za lokalizację ani dojazd w obrębie regionu. Po bezpłatnej konsultacji dostajecie wycenę ze stałą ceną.",
       },
       {
+        q: "Ile trwa wykonanie strony internetowej dla firmy z Wieruszowa?",
+        a: "Prosta strona firmowa to zwykle 2–4 tygodnie od przekazania materiałów. Strony z katalogiem produktów, wersjami językowymi albo sklepem trwają dłużej – termin podajemy w wycenie, przed rozpoczęciem prac.",
+      },
+      {
+        q: "Czy zajmiecie się stroną, którą zrobił ktoś inny?",
+        a: "Tak. Sprawdzamy stan strony, hostingu i kopii zapasowych, a potem proponujemy plan: bieżącą opiekę i poprawki albo przebudowę, jeśli strona jest zbyt przestarzała. Dostępy i domena zostają po Waszej stronie.",
+      },
+      {
+        q: "Czy oprócz strony zaprojektujecie logo i materiały firmowe?",
+        a: "Tak. Dla części klientów przygotowujemy komplet: logo, księgę znaku, wizytówki, papier firmowy i stronę. Jeśli macie już identyfikację, projektujemy stronę zgodnie z nią.",
+      },
+      {
         q: "Czy zrobicie stronę w języku niemieckim dla firmy eksportującej?",
         a: "Tak. Wdrażamy strony wielojęzyczne (np. polski + niemiecki + angielski) z osobnymi adresami dla każdej wersji, poprawnymi tagami hreflang i możliwością samodzielnego tłumaczenia treści w panelu. Tłumaczenia dostarcza klient lub tłumacz – my dbamy o techniczną stronę.",
       },
@@ -340,13 +374,17 @@ export const cityLandings: LandingPage[] = [
       },
     ],
     related: [
-      "pozycjonowanie-stron-wielun-sieradz-zdunska-wola",
+      "strony-wordpress-autorski-motyw",
+      "sklepy-internetowe-woocommerce",
       "strony-internetowe-wielun",
       "strony-internetowe-sieradz",
-      "sklepy-internetowe-woocommerce",
     ],
     keywords: [
       "strony internetowe Wieruszów",
+      "tworzenie stron internetowych Wieruszów",
+      "projektowanie stron internetowych Wieruszów",
+      "tworzenie stron www Wieruszów",
+      "webmaster Wieruszów",
       "projektowanie stron Wieruszów",
       "sklep internetowy Wieruszów",
       "pozycjonowanie Wieruszów",
