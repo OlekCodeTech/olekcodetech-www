@@ -42,6 +42,43 @@ export const cases: CaseStudy[] = [
     landings: ["systemy-dla-firm-transportowych", "aplikacje-webowe-react-nextjs", "aplikacje-mobilne-dla-firm", "oprogramowanie-na-zamowienie"],
   },
   {
+    slug: "czysty-filtr-strona-serwisu-dpf-i-warsztatu",
+    client: "Czysty Filtr",
+    title: "Strona WordPress dla serwisu DPF i warsztatu samochodowego Czysty Filtr z Lubania",
+    metaTitle: "Czysty Filtr – strona serwisu DPF | Case study",
+    metaDescription:
+      "Własny motyw WordPress dla serwisu DPF i warsztatu z Lubania: oferta z cenami, formularz odbioru filtra w trzech krokach, baza wiedzy i strony dla okolicznych miast.",
+    portfolioTitle: "Czysty Filtr – czyszczenie DPF Lubań",
+    url: "https://czystyfiltr.pl/",
+    type: "strona",
+    industry: "Czyszczenie filtrów DPF i warsztat samochodowy",
+    location: "Lubań",
+    year: "2026",
+    summary:
+      "Czysty Filtr to warsztat z Lubania, który czyści filtry DPF i FAP, katalizatory oraz układy SCR, myje ciśnieniowo kolektory i części, a obok tego prowadzi zwykłą obsługę aut: hamulce, zawieszenie, olej, klimatyzację i diagnostykę. Zbudowaliśmy dla niego stronę na własnym motywie WordPress, z ofertą i cenami podanymi wprost, opisem całego procesu krok po kroku, bazą wiedzy dla kierowców i osobnymi stronami dla miast z okolicy.",
+    challenge: [
+      "Kierowca z zapaloną kontrolką DPF chce szybko wiedzieć trzy rzeczy: czy czyszczenie w ogóle pomoże, ile kosztuje i skąd będzie wiadomo, że filtr został naprawdę wyczyszczony. Strona musiała odpowiadać na te pytania od pierwszego ekranu, a nie odsyłać po cenę do telefonu.",
+      "Druga sprawa to zasięg. Klienci takiego serwisu przyjeżdżają także z sąsiednich miast, więc strona miała być widoczna na zapytania z nazwą miejscowości i jednocześnie pokazywać, że na miejscu działa też normalny warsztat samochodowy.",
+    ],
+    scope: [
+      "Własny motyw WordPress w kolorach logo: pierwszy ekran z filmami z warsztatu, ceną od, gwarancją i terminem, przyciskiem do umówienia wizyty i numerem telefonu widocznym przez cały czas.",
+      "Cztery strony usług (DPF i FAP, katalizatory, SCR, mycie kolektorów i części), osobna strona dla pojazdów ciężarowych oraz strona warsztatu z bieżącą obsługą aut.",
+      "Cennik z podziałem na samochody osobowe, dostawcze, ciężarowe i maszyny, z jasną informacją, co jest w cenie, a co wycenia się osobno.",
+      "Strona „Jak to działa” i sekcja z przykładowym wydrukiem pomiaru przeciwciśnienia przed czyszczeniem i po nim, czyli dowodem, który klient dostaje razem z filtrem.",
+      "Formularze: krótka prośba o oddzwonienie oraz zamówienie odbioru filtra w trzech krokach (pojazd i usługa, adres, kontakt i dane do faktury), z ochroną przed spamem.",
+      "Baza wiedzy z 13 poradnikami: objawy zapchanego filtra, kody błędów, wypalanie, czyszczenie czy wymiana, a także tematy warsztatowe, takie jak olej, hamulce i klimatyzacja.",
+      "Siedem stron dla miast z okolicy: Zgorzelec, Bolesławiec, Jelenia Góra, Lwówek Śląski, Gryfów Śląski, Leśna i Świeradów-Zdrój.",
+      "Dane strukturalne warsztatu (adres, godziny, współrzędne) i pytań z odpowiedziami, filmy ładowane dopiero wtedy, gdy są potrzebne, baner zgody na cookies, regulamin i polityka prywatności.",
+    ],
+    stack: ["WordPress", "Własny motyw PHP", "JavaScript", "Schema.org", "Google Analytics"],
+    results: [
+      "Strona działa pod adresem czystyfiltr.pl. Klient widzi cenę, termin i gwarancję, zanim zadzwoni, a zgłoszenia z formularzy trafiają do warsztatu z kompletem danych o pojeździe i usłudze.",
+      "Nowe poradniki, ceny i treści właściciel dodaje w panelu WordPress. Formularz odbioru kurierem jest gotowy na uruchomienie tej usługi – do tego czasu zbiera zgłoszenia, na które warsztat oddzwania.",
+    ],
+    services: ["stronywww-aplikacje", "seo-content-marketing"],
+    landings: ["strony-wordpress-autorski-motyw", "strony-internetowe-dla-firm"],
+  },
+  {
     slug: "drobud-strona-nextjs-i-wizytowka-google-firmy-wykonczeniowej",
     client: "DroBud",
     title: "Strona w Next.js, SEO lokalne i wizytówka Google dla firmy wykończeniowej DroBud",
