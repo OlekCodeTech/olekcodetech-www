@@ -34,7 +34,7 @@ export const clients: Client[] = [
   { name: "MSPM", portfolioTitle: "MSPM - BIOGAZ", logo: "/images/clients/mspm-biogaz-pl.webp", width: 520, height: 83 },
   { name: "MyjemyTo.pl", portfolioTitle: "MyjemyTo.pl", logo: "/images/clients/myjemyto-pl.webp", width: 376, height: 120 },
   { name: "Apteki Burchaciński", portfolioTitle: "Apteki Burchaciński", logo: "/images/clients/apteka-burchacinscy-pl.webp", width: 352, height: 120 },
-  { name: "E-Numerika", portfolioTitle: "E-Numerika | Usługi Księgowe", logo: "/images/clients/e-numerika-pl.webp", width: 520, height: 112 },
+  { name: "E-Numerika", portfolioTitle: "E-Numerika – biuro rachunkowe online", logo: "/images/clients/e-numerika-pl.webp", width: 683, height: 112 },
   { name: "Restauracja Incognito", portfolioTitle: "Restauracja Incognito", logo: "/images/clients/restauracjaincognito-pl.webp", width: 340, height: 120 },
   { name: "BKP", portfolioTitle: "BKP - Ubezpieczenia", logo: "/images/clients/bkp-ubezpieczenia-pl.webp", width: 184, height: 120 },
   { name: "BKP", portfolioTitle: "BKP | Biuro Księgowo Podatkowe", logo: "/images/clients/bkp-com-pl.webp", width: 184, height: 120 },

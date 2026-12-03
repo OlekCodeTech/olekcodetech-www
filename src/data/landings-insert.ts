@@ -425,7 +425,7 @@ export const insertLandings: LandingPage[] = [
     ],
     portfolio: [
       "CRM E-Numerika Biuro Księgowe",
-      "E-Numerika | Usługi Księgowe",
+      "E-Numerika – biuro rachunkowe online",
       "BKP | Biuro Księgowo Podatkowe",
     ],
   },

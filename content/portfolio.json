@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "E-Numerika – biuro rachunkowe online",
+      "type": "strona",
+      "tags": "Rebranding · logo i brandbook · strona Next.js · kalkulatory i cennik · SEO · pakiet social media",
+      "url": "https://e-numerika.pl/",
+      "image": "/images/portfolio/E-Numerika.webp"
+    },
+    {
       "title": "Czysty Filtr – czyszczenie DPF Lubań",
       "type": "strona",
       "tags": "Strona Internetowa · własny motyw WordPress · cennik i baza wiedzy · SEO lokalne · Lubań",
@@ -285,13 +292,6 @@
       "tags": "Strona Internetowa",
       "url": "https://apteka-burchacinscy.pl/",
       "image": "/images/portfolio/Apteki.webp"
-    },
-    {
-      "title": "E-Numerika | Usługi Księgowe",
-      "type": "sklep",
-      "tags": "Sklep Internetowy",
-      "url": "https://e-numerika.pl/",
-      "image": "/images/portfolio/E-Numerika-2.webp"
     },
     {
       "title": "Restauracja Incognito",

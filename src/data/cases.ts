@@ -7,6 +7,55 @@ import type { CaseStudy } from "./types";
  */
 export const cases: CaseStudy[] = [
   {
+    slug: "e-numerika-rebranding-i-strona-biura-rachunkowego",
+    client: "E-Numerika",
+    title: "Rebranding i nowa strona w Next.js dla biura rachunkowego online E-Numerika",
+    metaTitle: "E-Numerika – rebranding i strona biura rachunkowego | Case study",
+    metaDescription:
+      "Nowe logo i brandbook, strona w Next.js z cennikiem, kalkulatorami i SEO, migracja z WordPressa bez utraty ruchu oraz pakiet social media i stopki e-mail dla biura rachunkowego.",
+    portfolioTitle: "E-Numerika – biuro rachunkowe online",
+    image: "/images/portfolio/E-Numerika-case.webp",
+    url: "https://e-numerika.pl/",
+    type: "strona",
+    industry: "Biuro rachunkowe",
+    location: "Szczecin",
+    year: "2026",
+    summary:
+      "E-Numerika to biuro rachunkowe, które prowadzi księgowość spółek z o.o. i jednoosobowych działalności, kadry i płace oraz sprawozdania finansowe – w pełni online, dla klientów z całej Polski. Przeprowadziliśmy pełny rebranding: nowe logo z brandbookiem, nowa strona w Next.js w miejsce WordPressa, rozbudowane SEO, a na koniec pakiet grafik do mediów społecznościowych i stopki e-mail dla zespołu.",
+    challenge: [
+      "Stara strona na WordPressie była wizytówką bez cennika i bez treści, które odpowiadają na pytania przedsiębiorców szukających biura rachunkowego. Biuro chciało skupić się na spółkach z o.o. oraz firmach budowlanych i deweloperskich, a strona nie pokazywała ani tej specjalizacji, ani przewag oferty: założenia spółki za 1 zł i programu do faktur w cenie.",
+      "Do tego dochodziła spójność marki: logo nie mówiło nic o księgowości, a profile w mediach społecznościowych i stopki e-mail wyglądały za każdym razem inaczej. Zmiana strony nie mogła też zgubić dotychczasowej widoczności w Google ani statystyk.",
+    ],
+    scope: [
+      "Nowe logo: litera „e” narysowana jak wykres kołowy, z poprzeczką w formie znaku równości (winien = ma), w dotychczasowych kolorach marki. Wersje poziome, pionowe i sygnet w kilku wariantach kolorystycznych.",
+      "Brandbook w PDF: budowa znaku, pole ochronne, kolory, typografia, zastosowania i przykłady błędnego użycia.",
+      "Strona w Next.js (statyczny eksport): cennik z zakładkami dla spółek, JDG i zakładania spółki za 1 zł, kalkulator kosztów księgowości przenoszący wycenę do formularza oraz kalkulator „JDG czy spółka z o.o.?” porównujący podatki, ZUS i składkę zdrowotną.",
+      "SEO: 13 stron usług (w tym zmiana biura rachunkowego i wdrożenie KSeF), strony branżowe z wyróżnieniem budownictwa i deweloperów, strony miast z jasną informacją o obsłudze wyłącznie online, blog w Markdown, dane strukturalne firmy, usług i FAQ, plik llms.txt.",
+      "Migracja z WordPressa: przekierowania 301 starych adresów, zachowana usługa Google Analytics 4 (ładowana dopiero po zgodzie, Consent Mode v2), weryfikacja w Google Search Console i Bing Webmaster Tools, IndexNow i zgłoszenie mapy strony.",
+      "Formularz kontaktowy w PHP z ochroną reCAPTCHA v3, rekord SPF dla poczty wysyłanej z hostingu, baner cookies z ikoną ustawień, polityka prywatności i polityka cookies z danymi spółki.",
+      "Pakiet social media: zdjęcia profilowe, okładki na Facebooka, LinkedIn i do wizytówki Google, karuzela o rebrandingu, relacje i okładki wyróżnień na Instagramie, z gotowymi opisami profili i tekstami postów.",
+      "Stopki e-mail w HTML dla zespołu i biura, z instrukcją ustawienia w Outlooku na komputerze, w przeglądarce i na telefonie.",
+    ],
+    stack: [
+      "Next.js 16 (statyczny eksport)",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "PHP (formularz)",
+      "reCAPTCHA v3",
+      "Google Analytics 4",
+      "Google Search Console",
+      "Bing Webmaster Tools",
+      "Hostinger",
+    ],
+    results: [
+      "Nowa strona działa pod adresem e-numerika.pl od 3 grudnia 2026 roku. Stare adresy przekierowują na nowe odpowiedniki, statystyki są zbierane w tej samej usłudze Google Analytics, a najważniejsze podstrony zostały zgłoszone do indeksowania w Google i Bing.",
+      "Biuro ma spójną markę na stronie, w mediach społecznościowych i w korespondencji. Nowe wpisy na blogu dodaje się jako pliki Markdown, a ceny i pakiety zmienia się w jednym miejscu, z którego korzystają cennik i kalkulatory.",
+    ],
+    services: ["stronywww-aplikacje", "seo-content-marketing"],
+    landings: ["strony-internetowe-dla-firm", "aplikacje-webowe-react-nextjs", "wsparcie-it-dla-biur-rachunkowych"],
+  },
+  {
     slug: "system-tms-dla-firmy-transportowej",
     client: "Firma transportowa (OlekCodeTech × KOVERN)",
     title: "System TMS dla firmy transportowej – zlecenia, trasy, flota i aplikacja kierowcy",
