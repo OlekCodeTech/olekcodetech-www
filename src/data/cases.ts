@@ -7,6 +7,53 @@ import type { CaseStudy } from "./types";
  */
 export const cases: CaseStudy[] = [
   {
+    slug: "autco-strona-stacji-kontroli-pojazdow-z-rezerwacja-online",
+    client: "AUTCO Stacje Kontroli Pojazdów",
+    title: "Strona WordPress z rezerwacją badań online dla stacji kontroli pojazdów AUTCO",
+    metaTitle: "AUTCO – strona SKP z rezerwacją online | Case study",
+    metaDescription:
+      "Strona na własnym motywie WordPress dla stacji kontroli pojazdów AUTCO w Błoniu i Starych Babicach: rezerwacja badań online, opinie z Google, GA4 i GTM.",
+    portfolioTitle: "AUTCO – Stacje Kontroli Pojazdów",
+    image: "/images/portfolio/AUTCO-case.webp",
+    url: "https://autco.pl/",
+    type: "strona",
+    industry: "Stacje kontroli pojazdów",
+    location: "Błonie i Stare Babice",
+    year: "2026",
+    summary:
+      "AUTCO to dwie stacje kontroli pojazdów na zachód od Warszawy – w Błoniu i w Starych Babicach – które wykonują badania techniczne, serwis klimatyzacji i kalibrację kamer oraz radarów ADAS. Dotąd stacje działały w sieci pod różnymi adresami. Przygotowaliśmy jedną stronę marki AUTCO na własnym motywie WordPress, z autorską wtyczką do rezerwacji badań online, opiniami pobieranymi z Google i kompletem narzędzi analitycznych, i uruchomiliśmy ją pod adresem autco.pl.",
+    challenge: [
+      "Strona miała łączyć dwie stacje pod jedną marką, a jednocześnie pozwolić kierowcy w kilka sekund wybrać tę bliższą: każda ma własny adres, godziny otwarcia, telefony, zakres usług i opinie w Google. Treści musiały trzymać się brandbooku AUTCO i być czytelne przede wszystkim na telefonie, bo stamtąd przychodzi większość klientów.",
+      "Zespół AUTCO chciał przyjmować rezerwacje badań przez internet bez abonamentu w zewnętrznym systemie, samodzielnie zmieniać ceny i opisy usług oraz pokazywać prawdziwe opinie klientów. Do tego dochodziło uporządkowanie kilku starszych domen firmy tak, żeby ruch z nich trafiał na nową stronę.",
+    ],
+    scope: [
+      "Projekt i wdrożenie zgodne z brandbookiem AUTCO: strona główna z wyszukiwarką stacji, osobne podstrony Błonia i Starych Babic, podstrony usług dla każdej stacji, cennik badań, oferta dla firm, FAQ, aktualności i polityka prywatności.",
+      "Własny motyw WordPress z panelem „AUTCO – treści”, w którym zespół edytuje stacje, usługi, ceny i godziny otwarcia bez znajomości kodu.",
+      "Autorska wtyczka rezerwacji: kalendarz wolnych terminów dla każdej stacji, potwierdzenia e-mail z plikiem do kalendarza, przypomnienia przed wizytą i powiadomienia dla stacji, a w panelu – lista rezerwacji z możliwością odwołania.",
+      "Opinie z Google pobierane automatycznie przez oficjalne Places API: aktualna ocena i liczba opinii obu stacji (4,9 przy 186 i 788 opiniach) oraz wybrane wpisy klientów, odświeżane dwa razy dziennie.",
+      "Dane strukturalne stacji (adres, godziny, ocena), mapa strony, weryfikacja w Google Search Console, a także Google Analytics 4 i Google Tag Manager uruchamiane dopiero po zgodzie na cookies – ze zdarzeniem wysłanej rezerwacji.",
+      "Wdrożenie na hostingu cyber_Folks: certyfikaty SSL, wymuszenie HTTPS, przekierowania 301 z dodatkowych domen firmy, mapa przekierowań adresów starej strony na odpowiadające im podstrony oraz konfiguracja nadawcy wiadomości z formularzy.",
+      "Testy formularzy i rezerwacji na produkcji, dostępy do Search Console, Analytics i Tag Managera dla zespołu klienta.",
+    ],
+    stack: [
+      "WordPress",
+      "Własny motyw PHP",
+      "Własna wtyczka rezerwacji (REST API)",
+      "Tailwind CSS 4",
+      "Google Places API",
+      "Google Analytics 4",
+      "Google Tag Manager",
+      "Google Search Console",
+      "cyber_Folks",
+    ],
+    results: [
+      "Strona działa pod adresem autco.pl od grudnia 2026 roku. Kierowcy rezerwują badania online w wybranej stacji, a potwierdzenia i powiadomienia trafiają automatycznie do klienta i do stacji.",
+      "Zespół AUTCO sam aktualizuje ceny, usługi i aktualności w panelu WordPress, a ocena i opinie z Google odświeżają się bez ręcznej pracy. Dziękujemy zespołowi AUTCO za zaufanie i świetną współpracę.",
+    ],
+    services: ["stronywww-aplikacje", "seo-content-marketing"],
+    landings: ["strony-wordpress-autorski-motyw", "systemy-rezerwacji-online", "strony-internetowe-dla-firm"],
+  },
+  {
     slug: "e-numerika-rebranding-i-strona-biura-rachunkowego",
     client: "E-Numerika",
     title: "Rebranding i nowa strona w Next.js dla biura rachunkowego online E-Numerika",

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "AUTCO – Stacje Kontroli Pojazdów",
+      "type": "strona",
+      "tags": "Strona Internetowa · własny motyw WordPress · rezerwacja badań online · opinie Google · GA4 i GTM · 2 stacje",
+      "url": "https://autco.pl/",
+      "image": "/images/portfolio/AUTCO.webp"
+    },
+    {
       "title": "E-Numerika – biuro rachunkowe online",
       "type": "strona",
       "tags": "Rebranding · logo i brandbook · strona Next.js · kalkulatory i cennik · SEO · pakiet social media",
