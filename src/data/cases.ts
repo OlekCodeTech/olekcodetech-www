@@ -290,7 +290,7 @@ export const cases: CaseStudy[] = [
     summary:
       "BIFOR to system do zarządzania przyjęciami dla sal weselnych, restauracji, hoteli i obiektów eventowych. Sala, zamawiający i goście pracują w nim na jednej aktualnej wersji ustaleń – od rezerwacji terminu do dnia przyjęcia. Program tworzą ludzie, którzy sami od lat prowadzą restaurację i organizują wesela. Zaprojektowaliśmy dla niego znak i księgę znaku, a potem zbudowaliśmy stronę sprzedażową z jednym celem: umówić prezentację programu.",
     challenge: [
-      "System obejmuje dużo: kalendarz, ankietę, listę gości i plan stołów, menu z wyceną, finanse, dokumenty, grafik zespołu i dostęp dla zamawiającego w telefonie. Strona nie mogła jednak tłumaczyć programu od A do Z – to zadanie rozmowy z handlowcem. Miała w kilka sekund pokazać, czym BIFOR jest i dla kogo, a potem prowadzić do formularza.",
+      "System obejmuje dużo: kalendarz, ustalenia, listę gości i plan stołów, menu z wyceną, finanse, dokumenty, grafik zespołu i dostęp dla zamawiającego w telefonie. Strona nie mogła jednak tłumaczyć programu od A do Z – to zadanie rozmowy z handlowcem. Miała w kilka sekund pokazać, czym BIFOR jest i dla kogo, a potem prowadzić do formularza.",
       "Klientowi zależało na prostocie: ekrany czytelne od pierwszego spojrzenia, bez przeładowanych makiet i bez opisów pisanych językiem informatyków. Największą przewagą produktu są ludzie i ich doświadczenie w organizacji przyjęć, więc zespół musiał dostać na stronie własne miejsce. Marka potrzebowała też uporządkowanego znaku i jasnych zasad jego użycia.",
     ],
     scope: [
