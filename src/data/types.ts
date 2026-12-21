@@ -5,6 +5,8 @@ export type Faq = { q: string; a: string };
 export type LandingSection = {
   title: string;
   text: string;
+  /** Akapit z linkiem wewnętrznym pod tekstem sekcji: `{before} <a>{label}</a>{after}` */
+  link?: { before: string; label: string; href: string; after?: string };
   bullets?: string[];
 };
 

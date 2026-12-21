@@ -181,6 +181,15 @@ export default function LandingView({ page }: { page: LandingPage }) {
                   <div id={slugify(s.title)} className="scroll-mt-28" />
                   <h2 className="text-2xl sm:text-3xl">{s.title}</h2>
                   <p className="mt-4 text-body sm:text-lg">{s.text}</p>
+                  {s.link && (
+                    <p className="mt-4 text-body sm:text-lg">
+                      {s.link.before}{" "}
+                      <Link href={s.link.href} className="font-semibold text-cyan underline-offset-4 hover:underline">
+                        {s.link.label}
+                      </Link>
+                      {s.link.after ?? "."}
+                    </p>
+                  )}
                   {s.bullets && <CheckList items={s.bullets.slice(0, 3)} className="mt-5" />}
                   {s.bullets && s.bullets.length > 3 && (
                     <details className="group mt-2.5">

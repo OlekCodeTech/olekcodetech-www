@@ -47,6 +47,19 @@ export function ServicesGrid({ compact }: { compact?: boolean }) {
             </div>
             <h3 className="mt-5 text-xl sm:text-2xl">{s.homeTitle}</h3>
             <p className="mt-3 text-body">{s.homeIntro}</p>
+            {!compact && s.homeLinks && (
+              <p className="mt-3 text-body">
+                {s.homeLinks.lead}{" "}
+                {s.homeLinks.items.map((l, j) => (
+                  <span key={l.href}>
+                    <Link href={l.href} className="font-semibold text-cyan underline-offset-4 hover:underline">
+                      {l.label}
+                    </Link>
+                    {j < s.homeLinks!.items.length - 2 ? ", " : j === s.homeLinks!.items.length - 2 ? " i " : "."}
+                  </span>
+                ))}
+              </p>
+            )}
             {!compact && (
               <>
                 <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-muted">{s.homeScopeLabel}</p>

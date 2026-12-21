@@ -143,6 +143,11 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/pozycjonowanie-stron-wielun-sieradz-zdunska-wola/" className="text-body transition hover:text-cyan">
+                Pozycjonowanie lokalne w regionie
+              </Link>
+            </li>
           </ul>
         </nav>
 
