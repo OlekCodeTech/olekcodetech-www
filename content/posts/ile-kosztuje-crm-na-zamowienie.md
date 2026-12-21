@@ -6,7 +6,7 @@ categories: ["Aplikacje i oprogramowanie"]
 excerpt: "Gotowy CRM kosztuje mało na start, ale płacisz co miesiąc za każdego użytkownika. Dedykowany CRM to jednorazowe wdrożenie i utrzymanie. Pokazujemy aktualne ceny Pipedrive, HubSpot, Zoho i Bitrix24 policzone na 3 i 5 lat, czynniki, od których zależy koszt CRM na zamówienie, oraz wzór, którym sprawdzisz, co się opłaca."
 seoTitle: "Ile kosztuje CRM na zamówienie? Koszt na 3 i 5 lat"
 seoDescription: "Ile kosztuje dedykowany system CRM, a ile abonament Pipedrive, HubSpot, Zoho czy Bitrix24 przez 3 i 5 lat? Czynniki wyceny i wzór na opłacalność."
-image: ""
+image: "/images/blog/ile-kosztuje-crm-na-zamowienie.webp"
 faq:
   - q: "Ile kosztuje CRM na zamówienie?"
     a: "Nie ma jednej stawki, bo koszt zależy od liczby modułów i procesów, ról użytkowników, integracji z innymi programami i migracji danych. Prosty CRM z kartoteką klientów, zleceniami i zadaniami to inny projekt niż system dla kilku działów połączony z ERP. Rzetelną kwotę da się podać po opisaniu procesu, dlatego najrozsądniej zacząć od MVP i wyceny etapowej."
