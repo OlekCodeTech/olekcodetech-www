@@ -9,6 +9,8 @@ export type Service = {
   homeIntro: string;
   homeScopeLabel: string;
   homeScope: string[];
+  /** Opcjonalny wiersz linków pod opisem karty na stronie głównej */
+  homeLinks?: { lead: string; items: { label: string; href: string }[] };
   icon: "web" | "app" | "automation" | "seo" | "care" | "integration";
   image: string;
   seo: { title: string; description: string };
@@ -291,7 +293,16 @@ export const services: Service[] = [
     homeIntro:
       "Budujemy widoczność stron internetowych w Google poprzez techniczne SEO oraz treści dopasowane do intencji użytkowników.",
     homeScopeLabel: "Zakres",
-    homeScope: ["SEO techniczne", "Content B2B i blogi eksperckie", "Struktura i optymalizacja treści"],
+    homeScope: ["Pozycjonowanie lokalne i wizytówka Google", "SEO techniczne", "Content B2B i blogi eksperckie", "Struktura i optymalizacja treści"],
+    homeLinks: {
+      lead: "Firmom z regionu pomagamy wyświetlać się wyżej w wynikach i na mapie Google:",
+      items: [
+        { label: "pozycjonowanie stron Wieluń", href: "/pozycjonowanie-stron-wielun/" },
+        { label: "Sieradz", href: "/pozycjonowanie-stron-sieradz/" },
+        { label: "Zduńska Wola", href: "/pozycjonowanie-stron-zdunska-wola/" },
+        { label: "Wieruszów", href: "/pozycjonowanie-stron-wieruszow/" },
+      ],
+    },
     icon: "seo",
     image: "/images/services/SEO-1.webp",
     seo: {
