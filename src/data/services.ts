@@ -386,6 +386,13 @@ export const services: Service[] = [
       "Rozwój funkcjonalności i utrzymanie aplikacji",
       "Wsparcie techniczne i helpdesk IT",
     ],
+    homeLinks: {
+      lead: "Firmom z Wielunia i okolic pomagamy też na miejscu:",
+      items: [
+        { label: "informatyk dla firm w Wieluniu", href: "/obsluga-informatyczna-wielun/" },
+        { label: "wdrożenia Microsoft 365", href: "/microsoft-365-wielun/" },
+      ],
+    },
     icon: "care",
     image: "/images/services/Opieka-IT.webp",
     seo: {

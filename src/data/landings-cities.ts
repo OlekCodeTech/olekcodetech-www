@@ -63,6 +63,7 @@ export const cityLandings: LandingPage[] = [
       {
         title: "Obsługa IT i automatyzacje dla firm z Wielunia",
         text: "Strona to często początek. Firmom z Wielunia porządkujemy też pocztę i dokumenty w Microsoft 365 lub Google Workspace, łączymy formularze ze strony z arkuszem albo CRM i automatyzujemy powtarzalne czynności w n8n lub Make – od powiadomień o zamówieniach po wystawianie dokumentów. Dla firm, które nie mają własnego informatyka, prowadzimy stałą opiekę: aktualizacje, kopie zapasowe, monitoring i pomoc, gdy coś nie działa. Przy awarii jesteśmy na miejscu, a nie na infolinii.",
+        link: { before: "Zobacz, co obejmuje", label: "obsługa informatyczna firm w Wieluniu", href: "/obsluga-informatyczna-wielun/", after: "." },
         bullets: [
           "Opieka nad stroną: aktualizacje, backupy, monitoring, poprawki",
           "Microsoft 365 / Google Workspace: poczta, dyski, udostępnianie",

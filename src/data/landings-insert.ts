@@ -307,6 +307,7 @@ export const insertLandings: LandingPage[] = [
       {
         title: "Z czym pomagamy biurom rachunkowym na co dzień",
         text: "Biuro rachunkowe pracuje pod terminy, więc awaria programu czy brak dostępu do bazy w dniu wysyłki deklaracji to realny problem. Naszym zadaniem jest, żeby do takich sytuacji nie dochodziło, a gdy się zdarzą – żeby pomoc była szybka. Instalujemy programy InsERT nexo na stanowiskach, konfigurujemy serwer Microsoft SQL do pracy wielu osób jednocześnie i przeprowadzamy aktualizacje, których w księgowości jest sporo, bo przepisy często się zmieniają. Każdą aktualizację poprzedzamy kopią baz. Ustawiamy uprawnienia tak, żeby pracownik miał dostęp tylko do tego, czym się zajmuje. Dbamy też o komputery, drukarki, sieć i pocztę. Zgłoszenia przyjmujemy telefonicznie i mailowo, a większość spraw rozwiązujemy zdalnie, bez czekania na wizytę informatyka.",
+        link: { before: "Prowadzisz firmę z innej branży? Zobacz, jak wygląda", label: "stała obsługa informatyczna w Wieluniu", href: "/obsluga-informatyczna-wielun/", after: "." },
         bullets: [
           "instalacja i aktualizacje Rewizora, Rachmistrza i Gratyfikanta nexo",
           "serwer SQL i praca wielostanowiskowa",

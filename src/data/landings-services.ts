@@ -1196,6 +1196,7 @@ export const serviceLandings: LandingPage[] = [
       {
         title: "Dla kogo jest zewnętrzny helpdesk IT",
         text: "Zewnętrzna obsługa IT opłaca się firmom, które mają od kilku do kilkudziesięciu stanowisk i nie potrzebują informatyka na pełen etat, ale potrzebują, żeby ktoś odebrał zgłoszenie dziś, a nie „jak będzie miał chwilę”. Pracujemy z biurami rachunkowymi, kancelariami, firmami handlowymi, produkcyjnymi i jednostkami publicznymi.",
+        link: { before: "Firmy z naszego miasta obsługujemy też na miejscu – zobacz, jak pracuje", label: "informatyk dla firm w Wieluniu", href: "/obsluga-informatyczna-wielun/", after: "." },
         bullets: [
           "firmy od 5 do 50 stanowisk bez własnego działu IT",
           "biura rachunkowe, kancelarie, agencje, firmy usługowe",
@@ -1273,7 +1274,7 @@ export const serviceLandings: LandingPage[] = [
         a: "Tak. Wdrażamy i migrujemy pocztę, konfigurujemy domeny, konta, grupy i uprawnienia, a potem administrujemy środowiskiem w ramach obsługi. Pomagamy też wybrać między Microsoft 365 a Google Workspace na podstawie sposobu pracy zespołu.",
       },
     ],
-    related: ["opieka-nad-strona-wordpress", "integracje-microsoft-365-sharepoint", "automatyzacja-n8n-make"],
+    related: ["obsluga-informatyczna-wielun", "opieka-nad-strona-wordpress", "integracje-microsoft-365-sharepoint", "automatyzacja-n8n-make"],
     keywords: [
       "helpdesk IT dla firm",
       "obsługa informatyczna firm",

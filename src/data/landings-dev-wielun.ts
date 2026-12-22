@@ -91,6 +91,7 @@ export const devCityLandingsWielun: LandingPage[] = [
       {
         title: "Jak pracujemy z firmą z Wielunia",
         text: "Zaczynamy od bezpłatnej konsultacji, która trwa około 30 minut – w naszym biurze przy ul. Liliowej 3, u Was albo przez telefon. Potem przychodzimy do firmy i oglądamy pracę na żywo: jakie dokumenty krążą, kto co wpisuje i gdzie giną informacje. Na tej podstawie przygotowujemy wycenę ze stałą ceną i terminem. Program budujemy etapami i po każdym pokazujemy działającą część, więc na bieżąco widzicie postęp i możecie zgłaszać uwagi. Po wdrożeniu szkolimy pracowników i zostajemy jako opieka techniczna. Kod źródłowy i prawa autorskie przechodzą na Was – program jest własnością firmy, a nie abonamentem.",
+        link: { before: "Potrzebujecie pomocy przy komputerach, poczcie i sieci, a nie nowego programu? Od tego jest nasz", label: "informatyk dla firm w Wieluniu", href: "/obsluga-informatyczna-wielun/", after: "." },
         bullets: [
           "Bezpłatna konsultacja 30 minut – w biurze, u klienta lub telefonicznie",
           "Wizyta w firmie i obejrzenie, jak wygląda praca na co dzień",

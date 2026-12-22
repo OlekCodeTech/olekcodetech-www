@@ -17,15 +17,15 @@ export const itWielunLandings: LandingPage[] = [
     topic: "it",
     navLabel: "Obsługa informatyczna Wieluń",
     title: "Obsługa informatyczna firm Wieluń – informatyk i wsparcie IT dla Twojej firmy",
-    metaTitle: "Obsługa informatyczna firm Wieluń | OlekCodeTech",
+    metaTitle: "Informatyk Wieluń – obsługa informatyczna firm | OlekCodeTech",
     metaDescription:
-      "Obsługa informatyczna firm w Wieluniu: helpdesk, komputery, poczta, kopie zapasowe, Microsoft 365 i programy InsERT. Umów bezpłatną konsultację 30 minut.",
+      "Informatyk dla firm w Wieluniu: helpdesk, komputery, poczta, kopie zapasowe, Microsoft 365 i programy InsERT. Na miejscu i zdalnie. Bezpłatna konsultacja.",
     eyebrow: "Lokalnie · Wieluń i powiat wieluński",
     city: "Wieluń",
     cityLocative: "w Wieluniu",
     lead: [
       "OlekCodeTech to firma technologiczna z Wielunia, która prowadzi obsługę informatyczną małych i średnich firm: pomoc dla pracowników, opiekę nad komputerami, pocztą, kopiami zapasowymi, siecią w biurze i programami, na których firma pracuje. Działamy od 2019 roku, biuro mamy przy ul. Liliowej 3 w Wieluniu. Pracujemy na miejscu w Wieluniu i powiecie wieluńskim oraz zdalnie.",
-      "Większość firm w okolicy nie potrzebuje informatyka na etacie, ale potrzebuje kogoś, kto zna ich komputery, hasła i programy i odbierze telefon, gdy przestanie działać poczta albo drukarka. Tym właśnie jest stała obsługa informatyczna: jedna firma IT, która pilnuje porządku na co dzień, a nie tylko gasi pożary.",
+      "Szukasz informatyka w Wieluniu? Większość firm w okolicy nie potrzebuje go na etacie, ale potrzebuje kogoś, kto zna ich komputery, hasła i programy i odbierze telefon, gdy przestanie działać poczta albo drukarka. Tym właśnie jest stała obsługa informatyczna: jedna firma IT, która pilnuje porządku na co dzień, a nie tylko gasi pożary.",
     ],
     sections: [
       {
@@ -115,6 +115,10 @@ export const itWielunLandings: LandingPage[] = [
       {
         q: "Czy informatyk przyjedzie do naszej firmy, czy wszystko jest zdalnie?",
         a: "Przyjeżdżamy, gdy jest taka potrzeba. Większość zgłoszeń rozwiązujemy zdalnie, bo to najszybsza droga – łączymy się z komputerem i naprawiamy problem przy pracowniku. Na miejscu pracujemy w Wieluniu i powiecie wieluńskim, a także w Wieruszowie, Sieradzu, Kępnie i Kluczborku: przy instalacji sprzętu, sieci, wdrożeniach programów i szkoleniach.",
+      },
+      {
+        q: "Czy naprawiacie komputery osób prywatnych?",
+        a: "Nie. Nie prowadzimy serwisu ani punktu naprawy komputerów i laptopów. Pracujemy z firmami: pomagamy pracownikom, konfigurujemy stanowiska, konta i pocztę, pilnujemy aktualizacji i kopii zapasowych oraz doradzamy przy zakupie sprzętu.",
       },
       {
         q: "Jak szybko reagujecie, gdy w firmie przestaje działać komputer albo poczta?",
